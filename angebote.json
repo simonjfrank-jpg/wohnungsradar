@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T22:10:13+01:00",
+ "stand": "2026-12-25T22:22:33+01:00",
  "angebote": [
   {
    "id": "aigner-44455",
@@ -432,6 +432,8 @@
    "gefunden": "2026-12-25",
    "erstbestand": true,
    "hinweis": "Projekt im Bau, Baujahr 2027. Stadtteil im Exposé nicht genannt, Aktionspreis 2.759.000 € zzgl. Stellplatz",
+   "lat": 48.133,
+   "lng": 11.552,
    "fotos": [
     "https://images.citigrund.de/qM_xPqNNf2PeQz3CsjE-jYBMeVMA6nwp_DFGoFnNdKI/gallery/aHR0cHM6Ly9pbWFnZS5vbm9mZmljZS5kZS9zbWFydDIwL09iamVrdGUvQ0lUSUdSVU5ELzE0OTg3LzY4N2ExNjE2LTk2NzktNDY3YS1hM2RlLTY2ZGVlODUwNGYwNS5qcGc",
     "https://images.citigrund.de/co0eWZnPQH5-_iMHgS4U0slNzXo53xJ25ibv__Z2VKw/gallery/aHR0cHM6Ly9pbWFnZS5vbm9mZmljZS5kZS9zbWFydDIwL09iamVrdGUvQ0lUSUdSVU5ELzE0OTg3LzA5YjA0Yzk5LTQ3NTctNGJkOS1iOGJmLTU3OGFmM2E0NTUyMi5qcGc",
@@ -509,6 +511,8 @@
    "gefunden": "2026-12-25T18:45:00+01:00",
    "erstbestand": true,
    "hinweis": "Sofort frei, provisionsfrei",
+   "lat": 48.1338,
+   "lng": 11.598,
    "fotos": [
     "https://cdn.prod.website-files.com/6981c975168ffd0c472353fa/6ac0b75e9cdf2b02e1be565d_big_Hauseingang.jpeg",
     "https://cdn.prod.website-files.com/6981c975168ffd0c472353fa/6ac0b75f9cdf2b02e1be56a4_big_Fassadendetail.jpeg",
@@ -559,6 +563,8 @@
    "gefunden": "2026-12-25",
    "erstbestand": true,
    "hinweis": "",
+   "lat": 48.141,
+   "lng": 11.572,
    "fotos": [
     "https://cdn.prod.website-files.com/6641d2ad9597cd4a15391939/6a18807b039f41b3248ee630_69fb4670223932a7f7bd2fc5_titelbild.jpeg"
    ]
@@ -623,6 +629,8 @@
    "gefunden": "2026-12-25",
    "erstbestand": true,
    "hinweis": "",
+   "lat": 48.1437,
+   "lng": 11.566,
    "fotos": [
     "https://uploadcare.engelvoelkers.com/830b65c6-2cfc-4980-80cc-2bb6286284ad/-/format/webp/-/stretch/off/-/progressive/yes/-/scale_crop/1440x960/center/-/quality/lighter/",
     "https://uploadcare.engelvoelkers.com/fd589da4-45fe-4926-b3fd-a58e9e1755bd/-/format/webp/-/stretch/off/-/progressive/yes/-/scale_crop/1440x960/center/-/quality/lighter/",
@@ -800,6 +808,8 @@
    "gefunden": "2026-12-25",
    "erstbestand": true,
    "hinweis": "",
+   "lat": 48.155,
+   "lng": 11.611,
    "fotos": [
     "https://uploadcare.engelvoelkers.com/096f1810-d8dc-4495-9531-a0950bb320e8/-/format/webp/-/stretch/off/-/progressive/yes/-/scale_crop/1440x960/center/-/quality/lighter/",
     "https://uploadcare.engelvoelkers.com/6dc3c1fc-a338-49e8-9bf2-7104abaabfa6/-/format/webp/-/stretch/off/-/progressive/yes/-/scale_crop/1440x960/center/-/quality/lighter/",
@@ -907,6 +917,8 @@
    "gefunden": "2026-12-25",
    "erstbestand": true,
    "hinweis": "Bezug ab sofort",
+   "lat": 48.14,
+   "lng": 11.6,
    "fotos": [
     "https://www.grafimmo.de/typo3temp/assets/_processed_/3/b/csm_a6f48522-5f71-47ec-aae7-ecb647894e0a_6920104f77.jpg",
     "https://www.grafimmo.de/typo3temp/assets/_processed_/2/f/csm_d7ac4f03-3295-49cc-a19b-a8fce68788fe_6b5f2e71e4.jpg",
@@ -943,6 +955,33 @@
     "https://www.grafimmo.de/typo3temp/assets/_processed_/d/3/csm_37c2cd60-2387-4b93-86ee-38a6e87ee56d_f63a002650.jpg",
     "https://www.grafimmo.de/typo3temp/assets/_processed_/5/d/csm_a98bada8-4921-4e83-bc8b-0138a579a7a6_8b900c2ffc.jpg",
     "https://www.grafimmo.de/typo3temp/assets/_processed_/b/6/csm_dc032568-db58-4c05-9e5f-b61a3c67d33b_cf3767d6a7.jpg"
+   ]
+  },
+  {
+   "id": "graf-8368-sk",
+   "titel": "Vermietetes Dachgeschoss mit Südwestbalkon",
+   "viertel": "Schwabing",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 101.81,
+   "preis": 898000,
+   "balkon": "ja",
+   "balkonText": "Großer Südwestbalkon",
+   "makler": "Graf",
+   "url": "https://www.grafimmo.de/expose/8368-sk/raritaeten-dachgeschosswohnung-in-u-bahn-naehe/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:19:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Vermietet seit 2014, 1.400 € kalt. Stellplatz zzgl. 25.000 €",
+   "fotos": [
+    "https://www.grafimmo.de/typo3temp/assets/_processed_/f/a/csm__351183_9ffff3a170.jpg",
+    "https://www.grafimmo.de/typo3temp/assets/_processed_/d/7/csm__351191_794c5b919c.jpg",
+    "https://www.grafimmo.de/typo3temp/assets/_processed_/0/9/csm__351193_8b113ba139.jpg",
+    "https://www.grafimmo.de/typo3temp/assets/_processed_/7/3/csm__351195_df1821a559.jpg",
+    "https://www.grafimmo.de/typo3temp/assets/_processed_/2/0/csm__351201_56ad7e53b6.jpg",
+    "https://www.grafimmo.de/typo3temp/assets/_processed_/3/c/csm__351207_a99ff2798d.jpg",
+    "https://www.grafimmo.de/typo3temp/assets/_processed_/0/1/csm__351211_5e3644cb9f.jpg",
+    "https://www.grafimmo.de/typo3temp/assets/_processed_/d/c/csm__351213_bcc7802eb9.jpg"
    ]
   },
   {
@@ -1102,6 +1141,28 @@
    "fotos": []
   },
   {
+   "id": "immobilien-atelier-moehlstr-388",
+   "titel": "Penthouse mit umlaufender Dachterrasse, Möhlstraße",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 7,
+   "qm": 388,
+   "preis": null,
+   "balkon": "ja",
+   "balkonText": "Umlaufende Dachterrasse",
+   "makler": "Immobilien Atelier",
+   "url": "https://www.immobilien-atelier.de/immobilien/barrierefreies-luxus-wohnen-direkt-am-herzopark-einzigartiges-penthouse/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:19:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Preis auf Anfrage. Derzeit unsaniert, Übergabe kernsaniert",
+   "fotos": [
+    "https://www.immobilien-atelier.de/img/c338566056ac.webp",
+    "https://www.immobilien-atelier.de/img/1c2a73a65513.webp",
+    "https://www.immobilien-atelier.de/img/10567d2968f6.webp"
+   ]
+  },
+  {
    "id": "kpc-69126",
    "titel": "Dachgeschoss im Glockenbachviertel",
    "viertel": "Ludwigsvorstadt-Isarvorstadt",
@@ -1171,6 +1232,8 @@
    "gefunden": "2026-12-25T18:55:00+01:00",
    "erstbestand": true,
    "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.149,
+   "lng": 11.5755,
    "fotos": [
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-JUVkYnCCki297yxPrhW3CxYP-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof_.jpeg",
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-9CQWQaiL3CGtu38UcizmESZ6-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof.jpg",
@@ -1197,6 +1260,8 @@
    "gefunden": "2026-12-25T18:55:00+01:00",
    "erstbestand": true,
    "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.149,
+   "lng": 11.5755,
    "fotos": [
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-JUVkYnCCki297yxPrhW3CxYP-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof_.jpeg",
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-9CQWQaiL3CGtu38UcizmESZ6-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof.jpg",
@@ -1223,6 +1288,8 @@
    "gefunden": "2026-12-25T18:55:00+01:00",
    "erstbestand": true,
    "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.149,
+   "lng": 11.5755,
    "fotos": [
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-JUVkYnCCki297yxPrhW3CxYP-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof_.jpeg",
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-9CQWQaiL3CGtu38UcizmESZ6-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof.jpg",
@@ -1249,6 +1316,8 @@
    "gefunden": "2026-12-25T18:55:00+01:00",
    "erstbestand": true,
    "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.149,
+   "lng": 11.5755,
    "fotos": [
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-JUVkYnCCki297yxPrhW3CxYP-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof_.jpeg",
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-9CQWQaiL3CGtu38UcizmESZ6-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof.jpg",
@@ -1275,6 +1344,8 @@
    "gefunden": "2026-12-25T18:55:00+01:00",
    "erstbestand": true,
    "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.149,
+   "lng": 11.5755,
    "fotos": [
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-JUVkYnCCki297yxPrhW3CxYP-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof_.jpeg",
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-9CQWQaiL3CGtu38UcizmESZ6-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof.jpg",
@@ -1301,6 +1372,8 @@
    "gefunden": "2026-12-25T18:55:00+01:00",
    "erstbestand": true,
    "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.149,
+   "lng": 11.5755,
    "fotos": [
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-JUVkYnCCki297yxPrhW3CxYP-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof_.jpeg",
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-9CQWQaiL3CGtu38UcizmESZ6-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof.jpg",
@@ -1327,6 +1400,8 @@
    "gefunden": "2026-12-25T18:55:00+01:00",
    "erstbestand": true,
    "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.149,
+   "lng": 11.5755,
    "fotos": [
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-JUVkYnCCki297yxPrhW3CxYP-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof_.jpeg",
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-9CQWQaiL3CGtu38UcizmESZ6-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof.jpg",
@@ -1353,6 +1428,8 @@
    "gefunden": "2026-12-25T18:55:00+01:00",
    "erstbestand": true,
    "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.149,
+   "lng": 11.5755,
    "fotos": [
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-JUVkYnCCki297yxPrhW3CxYP-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof_.jpeg",
     "https://www.legat-living.de/files/estatemanager/data/Legat/5012977/5012977-9CQWQaiL3CGtu38UcizmESZ6-MAX%20HOFE%20-%20Aussenansicht%2C%20Innenhof.jpg",
@@ -1390,6 +1467,60 @@
     "https://lehmannhueber.de/wp-content/uploads/immomakler/attachments/95bac1f8b25a354003266a45bc7e3031/73463-1200x800.webp",
     "https://lehmannhueber.de/wp-content/uploads/immomakler/attachments/95bac1f8b25a354003266a45bc7e3031/73465-1200x800.webp",
     "https://lehmannhueber.de/wp-content/uploads/immomakler/attachments/95bac1f8b25a354003266a45bc7e3031/73473-1200x799.webp"
+   ]
+  },
+  {
+   "id": "martin-weiss-immobilien-01-834-26",
+   "titel": "Sanierte 4 Zimmer an der Maximilianstraße",
+   "viertel": "Altstadt-Lehel",
+   "kind": "miete",
+   "zimmer": 4,
+   "qm": 133,
+   "preis": 3750,
+   "balkon": "offen",
+   "balkonText": "",
+   "makler": "Martin Weiß",
+   "url": "https://martin-weiss-immobilien.de/vermietung/wohnungen-muenchen-1464.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:19:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Gesamtmiete 4.250 €. Wird noch saniert, Bezugstermin nicht genannt. Balkon im Exposé nicht erwähnt",
+   "fotos": [
+    "https://www.martin-weiss-immobilien.de/immobilien/1464/titel.jpg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1464/img_0340.jpg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1464/img_0388.jpg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1464/img_0363.jpg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1464/img_0379.jpg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1464/img_0381.jpg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1464/img_0384.jpg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1464/img_0405.jpg"
+   ]
+  },
+  {
+   "id": "martin-weiss-immobilien-02-150-26",
+   "titel": "4 Zimmer mit Galerie, Südbalkon und Dachterrasse nahe der Isar",
+   "viertel": "Altstadt-Lehel",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 132.19,
+   "preis": 1599000,
+   "balkon": "ja",
+   "balkonText": "Südbalkon und Süd-Dachterrasse, rund 15 m²",
+   "makler": "Martin Weiß",
+   "url": "https://martin-weiss-immobilien.de/verkauf/wohnungen-muenchen-1430.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:19:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Stellplatz zzgl. 25.000 €. Verfügbarkeit im Exposé nicht genannt",
+   "fotos": [
+    "https://www.martin-weiss-immobilien.de/immobilien/1430/img_6173.jpeg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1430/img_3874.jpeg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1430/img_6139.jpeg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1430/img_6145.jpeg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1430/img_3880.jpeg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1430/img_3899.jpeg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1430/img_3902.jpeg",
+    "https://www.martin-weiss-immobilien.de/immobilien/1430/img_3912.jpeg"
    ]
   },
   {
@@ -1458,6 +1589,8 @@
    "gefunden": "2026-12-25T18:45:00+01:00",
    "erstbestand": true,
    "hinweis": "Möbliert, 6.450 € laut Übersicht inkl. Nebenkosten, Kaltmiete nicht genannt. 6 bis 36 Monate",
+   "lat": 48.1368,
+   "lng": 11.556,
    "fotos": [
     "https://www.mrlodge.de/cdn/oig-sm/14956/4271/10/Wohnbereich_10.jpg?t=1786098705",
     "https://www.mrlodge.de/cdn/oig-sm/14956/4381/10/Dachterrasse_10.jpg?t=1786098705",
@@ -1533,6 +1666,33 @@
    "erstbestand": true,
    "hinweis": "Link führt zur Übersicht, Makler und Direktlink waren nicht auslesbar",
    "fotos": []
+  },
+  {
+   "id": "norbert-marte-immobilien-v-l38cb011",
+   "titel": "4,5-Zimmer-Altbau nahe Goetheplatz",
+   "viertel": "Ludwigsvorstadt-Isarvorstadt",
+   "kind": "kauf",
+   "zimmer": 4.5,
+   "qm": 117,
+   "preis": 1190000,
+   "balkon": "ja",
+   "balkonText": "Südwestbalkon zum Innenhof",
+   "makler": "Norbert Marte",
+   "url": "https://www.immobilienmarte.de/detailseite/1607-45-zimmer-wohnung-im-altbau/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:19:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Verfügbarkeit im Exposé nicht genannt",
+   "fotos": [
+    "https://acnaayzuen.cloudimg.io/v7/https://image.onoffice.de/smart20/Objekte/ImmobilienMarteMuenchen/1607/_60945.jpg?force_format=webp&org_if_sml=1&w=1920",
+    "https://acnaayzuen.cloudimg.io/v7/https://image.onoffice.de/smart20/Objekte/ImmobilienMarteMuenchen/1607/_60947.jpg?force_format=webp&org_if_sml=1&w=1920",
+    "https://acnaayzuen.cloudimg.io/v7/https://image.onoffice.de/smart20/Objekte/ImmobilienMarteMuenchen/1607/_60957.jpg?force_format=webp&org_if_sml=1&w=1920",
+    "https://acnaayzuen.cloudimg.io/v7/https://image.onoffice.de/smart20/Objekte/ImmobilienMarteMuenchen/1607/_60949.jpg?force_format=webp&org_if_sml=1&w=1920",
+    "https://acnaayzuen.cloudimg.io/v7/https://image.onoffice.de/smart20/Objekte/ImmobilienMarteMuenchen/1607/_60953.jpg?force_format=webp&org_if_sml=1&w=1920",
+    "https://acnaayzuen.cloudimg.io/v7/https://image.onoffice.de/smart20/Objekte/ImmobilienMarteMuenchen/1607/_60951.jpg?force_format=webp&org_if_sml=1&w=1920",
+    "https://acnaayzuen.cloudimg.io/v7/https://image.onoffice.de/smart20/Objekte/ImmobilienMarteMuenchen/1607/_60955.jpg?force_format=webp&org_if_sml=1&w=1920",
+    "https://acnaayzuen.cloudimg.io/v7/https://image.onoffice.de/smart20/Objekte/ImmobilienMarteMuenchen/1607/_60961.jpg?force_format=webp&org_if_sml=1&w=1920"
+   ]
   },
   {
    "id": "ohnemakler-b9rb8g",
@@ -1626,6 +1786,8 @@
    "gefunden": "2026-12-25",
    "erstbestand": true,
    "hinweis": "Preis inklusive Stellplatz (50.000 €)",
+   "lat": 48.1475,
+   "lng": 11.5555,
    "fotos": [
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/city-toplage-exquisites-hervorragend-geschnittenes-stadtdomizil-mit-4-zimmern_10023/bilder/weblication/wThumbnails/etw-3451-wohnen-essen-2-ed24e9d8-db5257eb@1600w.jpg?1797518830",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/city-toplage-exquisites-hervorragend-geschnittenes-stadtdomizil-mit-4-zimmern_10023/bilder/weblication/wThumbnails/etw-3451-kochen-1-58161ce5-db5257eb@1600w.jpg?1797518835"
@@ -1647,6 +1809,8 @@
    "gefunden": "2026-12-25",
    "erstbestand": true,
    "hinweis": "Sofort verfügbar",
+   "lat": 48.153,
+   "lng": 11.609,
    "fotos": [
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/jugendstil-im-herzogpark-altbau-wohnung-von-1911-mit-stuck-fischgraetparkett-und-sued-westbalkon_12102/bilder/weblication/wThumbnails/etw-3909-drohne-1-8f6ba049-db5257eb@1600w.jpg?1796919668",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/jugendstil-im-herzogpark-altbau-wohnung-von-1911-mit-stuck-fischgraetparkett-und-sued-westbalkon_12102/bilder/weblication/wThumbnails/etw-3909-detail-7-bde1ec2e-db5257eb@1600w.jpg?1796919672",

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Prüfprotokoll Wohnungsradar</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17130c);--ink:light-dark(#1d1a14,#f6efdf);--soft:light-dark(#645d4e,#b9ae97);--line:light-dark(#ddd6c6,#3d3626);--sun:light-dark(#f4c33d,#4a3809);--sunink:light-dark(#1d1a14,#fbeec6);--red:light-dark(#ad2417,#ff8d7c);--empty:light-dark(#efe8d7,#292216)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+h1,h2,p,dl,dd{margin:0}h1,h2{line-height:1.15;text-wrap:balance}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header{background:var(--sun);color:var(--sunink);padding-block:24px 18px}
+h1{font-size:clamp(28px,6vw,42px);font-weight:800}
+header a{color:inherit;font-weight:600;display:inline-block;padding-block:8px}
+#q{font-size:20px;font-weight:700;max-width:60ch;padding-top:24px}#h{color:var(--soft);max-width:75ch;margin-top:8px}
+.f{display:flex;flex-wrap:wrap;gap:10px;padding-block:20px 8px}.f>*{flex:1 1 200px;min-height:44px;font:inherit;font-size:16px;color:inherit;border:1px solid var(--soft);border-radius:6px;background:var(--bg);padding:6px 10px}
+#n{color:var(--soft);padding-block:8px}ul{list-style:none;margin:0;padding:0 0 56px}
+li{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 110px;gap:4px 24px;padding-block:12px;border-top:1px solid var(--line)}
+li a{color:inherit;font-weight:700;text-underline-offset:3px}li{overflow-wrap:anywhere}li small{display:block;color:var(--soft);font-size:14px}li time{text-align:right;color:var(--soft)}
+.aus{color:var(--red);font-weight:700}.ok{font-weight:700}
+@media(max-width:640px){li{grid-template-columns:minmax(0,1fr) auto}li>div:nth-child(2){grid-row:2;grid-column:1/-1}}
+</style></head><body>
+<header><div class="in"><a href="./">‹ Zu den Wohnungen</a><h1>Prüfprotokoll</h1></div></header>
+<main class="in"><p id="q" role="status">Lade Protokoll …</p><p id="h"></p>
+<div class="f"><select id="lauf" aria-label="Lauf wählen"></select><select id="erg" aria-label="Ergebnis"><option value="">Alle Ergebnisse</option><option>gelesen</option><option>teilweise</option><option>keine Angebote</option><option>nicht lesbar</option><option>nicht erreichbar</option></select><input id="such" type="search" placeholder="Makler suchen" aria-label="Makler suchen"></div>
+<p id="n"></p><ul id="l"></ul></main>
+<script>
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const wann=(s,o)=>new Date(s).toLocaleString("de-DE",{timeZone:"Europe/Berlin",...o});let E=[];
+function zeig(){const q=$("such").value.trim().toLowerCase(),R=E.filter(e=>(!$("erg").value||e.ergebnis===$("erg").value)&&(!q||e.name.toLowerCase().includes(q)));
+  $("n").textContent=R.length+" von "+E.length+" Quellen";
+  $("l").replaceChildren(...R.map(e=>{const l=el("li"),a=el("div"),b=el("div"),k=el("a","",e.name);if(/^https?:/.test(e.url)){k.href=e.url;k.target="_blank";k.rel="noopener noreferrer"}a.append(k);if(e.notiz)a.append(el("small","",e.notiz));
+    b.append(el("span",e.ergebnis.startsWith("nicht")?"aus":"ok",e.ergebnis[0].toUpperCase()+e.ergebnis.slice(1)));if(e.gelesen!=null)b.append(el("small","",e.gelesen+(e.gelesen===1?" Angebot":" Angebote")+" auf der Seite, "+(e.treffer||0)+" passend"));
+    l.append(a,b,el("time","",wann(e.zeit,{day:"numeric",month:"numeric",hour:"2-digit",minute:"2-digit"})));return l}))}
+async function lade(id){const j=await(await fetch("protokolle/"+id+".json",{cache:"no-cache"})).json();E=j.eintraege;$("q").textContent=j.quote;
+  $("h").textContent=j.nachtrag?"Nachgetragener Stand vom ersten Tag: je Makler die letzte Prüfung. Die Zahl der gelesenen Angebote wurde da noch nicht erfasst.":"Jede Zeile ist eine Quelle, die in diesem Lauf aufgerufen wurde. Der Name führt zur geprüften Seite.";zeig()}
+$("lauf").onchange=()=>lade($("lauf").value).catch(f);$("erg").onchange=$("such").oninput=zeig;const f=()=>{$("q").textContent="Das Protokoll lädt nicht. Bitte die Seite neu öffnen."};
+fetch("protokoll.json",{cache:"no-cache"}).then(r=>r.json()).then(j=>{j.laeufe.forEach(x=>$("lauf").append(new Option(wann(x.ende,{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})+" Uhr, "+x.quellen+" Quellen",x.id)));return lade(j.laeufe[0].id)}).catch(f);
+</script></body></html>

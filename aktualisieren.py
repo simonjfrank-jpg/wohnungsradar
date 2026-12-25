@@ -6,6 +6,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 ziel = os.path.join(os.path.dirname(os.path.abspath(__file__)), "angebote.json")
 FELDER = ["titel","viertel","kind","zimmer","qm","preis","balkon","balkonText","makler","url","status","gefunden","erstbestand","hinweis"]
+LAGE = ["lat","lng"]  # für die Karte, nur wenn im Exposé genannt
 alt = {a["id"]: a for a in json.load(open(ziel))["angebote"]}
 neu = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else {}
 out = []
@@ -13,7 +14,7 @@ for z in open(sys.argv[1]):
     if not z.strip(): continue
     d = json.loads(z)
     if d["data"].get("status") == "weg": continue
-    a = {"id": d["id"], **{k: d["data"].get(k) for k in FELDER}}
+    a = {"id": d["id"], **{k: d["data"].get(k) for k in FELDER}, **{k: d["data"][k] for k in LAGE if d["data"].get(k) is not None}}
     v = alt.get(d["id"], {}); n = neu.get(d["id"])
     a["fotos"], h = v.get("fotos", []), v.get("fotoHinweis")
     if isinstance(n, dict): a["fotos"], h = n["fotos"], n.get("hinweis")
