@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<title>Wohnungsradar München</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><path d='M16 3 30 15H2z' fill='%23ad2417'/><path d='M5 15h22v14H5z' fill='%23f4c33d'/></svg>">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#17130c);--ink:light-dark(#1d1a14,#f6efdf);--soft:light-dark(#645d4e,#b9ae97);--line:light-dark(#ddd6c6,#3d3626);--sun:light-dark(#f4c33d,#4a3809);--sunink:light-dark(#1d1a14,#fbeec6);--red:light-dark(#ad2417,#ff8d7c);--empty:light-dark(#efe8d7,#292216)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+.in{max-width:1240px;margin:auto;padding-inline:max(16px,3vw)}
+h1,h2,p,dl,dd{margin:0}h1,h2{line-height:1.15;text-wrap:balance}
+button,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+header{background:var(--sun);color:var(--sunink);padding-block:24px 18px}
+h1{font-size:clamp(28px,6vw,42px);font-weight:800}
+#stand{margin-top:4px}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding-block:10px}
+.bar .in{display:flex;flex-wrap:wrap;gap:8px}
+.seg{display:flex;border:1px solid var(--soft);border-radius:6px;overflow:hidden;flex:1 1 170px}
+.seg button{flex:1;min-height:44px;border:0;background:none;font-weight:600;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+select{flex:1 1 140px;min-height:44px;font-size:16px;border:1px solid var(--soft);border-radius:6px;background:var(--bg);padding:6px 8px}
+#zahl{font-weight:700;font-size:18px;padding-block:18px 12px}
+#liste{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,350px),1fr));gap:36px 28px;padding-bottom:56px}
+.fotos{position:relative}
+.bahn{display:flex;gap:6px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:8px;overscroll-behavior-x:contain}
+.bahn::-webkit-scrollbar{display:none}
+.bahn button{flex:0 0 93%;padding:0;border:0;background:var(--empty);aspect-ratio:3/2;scroll-snap-align:start;border-radius:8px;overflow:hidden;cursor:zoom-in}
+.bahn button:only-child{flex-basis:100%}
+.bahn img{display:block;width:100%;height:100%;object-fit:cover}
+.leer{display:grid;place-items:center;aspect-ratio:3/2;background:var(--empty);border-radius:8px;color:var(--soft);padding:24px;text-align:center}
+.zahl{position:absolute;left:10px;bottom:10px;background:#000a;color:#fff;font-size:14px;font-weight:600;border-radius:4px;padding:2px 8px;pointer-events:none}
+.pf{position:absolute;top:50%;translate:0 -50%;width:44px;height:44px;border:0;border-radius:50%;background:#000a;color:#fff;font-size:24px;line-height:1;cursor:pointer;display:none}
+.pf.v{left:8px}.pf.n{right:8px}
+@media(hover:hover) and (pointer:fine){.fotos:hover .pf,.pf:focus-visible{display:block}}
+.kopf{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:12px}
+.preis{font-size:25px;font-weight:800;line-height:1.1}
+.qmp{color:var(--soft);font-size:15px;white-space:nowrap}
+h2{font-size:18px;font-weight:700;margin-top:6px}
+.fakt{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px;padding-block:10px;border-block:1px solid var(--line)}
+.fakt dt,.mak dt{font-size:13px;color:var(--soft)}.fakt dd{font-weight:700;font-size:18px}
+.mak{margin-top:10px}.mak dd{font-weight:700}
+.info{color:var(--soft);font-size:15px;margin-top:6px}
+.tag{display:inline-block;border:1px solid currentColor;color:var(--red);font-size:14px;font-weight:700;border-radius:4px;padding:0 7px;margin-right:6px}
+.akt{display:flex;gap:8px;margin-top:12px}
+.akt>*{flex:1;min-height:44px;border-radius:6px;border:1px solid var(--ink);display:grid;place-items:center;font-weight:600;background:none;text-decoration:none;color:inherit;cursor:pointer;padding:6px 10px}
+.akt a{background:var(--ink);color:var(--bg)}
+.akt button[aria-pressed=true]{background:var(--sun);color:var(--sunink);border-color:var(--sun)}
+.nix{grid-column:1/-1;padding:24px 0;max-width:52ch}
+dialog{border:0;padding:0;margin:0;width:100vw;height:100dvh;max-width:none;max-height:none;background:#0d0c0a;color:#fff}
+dialog .bahn{height:100%;gap:0;border-radius:0}
+dialog .bahn img{flex:0 0 100%;height:100%;object-fit:contain;scroll-snap-align:center;scroll-snap-stop:always}
+#zu{position:absolute;top:max(12px,env(safe-area-inset-top));right:12px;min-height:44px;padding:0 16px;border:0;border-radius:6px;background:#fff;color:#111;font-weight:700;z-index:1;cursor:pointer}
+dialog .zahl{bottom:max(16px,env(safe-area-inset-bottom));left:16px;font-size:16px}dialog .pf{display:block}
+@media(pointer:coarse){dialog .pf{display:none}}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px;padding-block:20px 40px}footer p{max-width:75ch}
+</style>
+</head>
+<body>
+<header><div class="in"><h1>Wohnungsradar München</h1><p id="stand">Ab 100 m² und 4 Zimmern</p></div></header>
+<div class="bar"><div class="in">
+<div class="seg" role="group" aria-label="Kauf oder Miete"><button data-k="kauf">Kauf</button><button data-k="miete">Miete</button></div>
+<select id="viertel" aria-label="Viertel"><option value="">Alle Viertel</option></select>
+<select id="makler" aria-label="Makler"><option value="">Alle Makler</option></select>
+<select id="sort" aria-label="Sortierung"><option value="neu">Neueste zuerst</option><option value="preis">Preis aufsteigend</option><option value="qm">Größte zuerst</option><option value="merk">Nur gemerkte</option></select>
+</div></div>
+<main class="in"><p id="zahl" role="status">Lade Wohnungen …</p><section id="liste" aria-label="Wohnungen"></section></main>
+<footer><div class="in"><p>Private Übersicht zur Wohnungssuche. Angaben ohne Gewähr, maßgeblich ist das Exposé des Maklers. Fotos werden direkt von den Webseiten der jeweiligen Anbieter geladen, die Rechte liegen dort. „Merken“ speichert nur auf diesem Gerät.</p></div></footer>
+<dialog id="gross" aria-label="Fotos groß"><button id="zu">Schließen</button><div class="bahn"></div><button class="pf v" aria-label="Vorheriges Foto">‹</button><button class="pf n" aria-label="Nächstes Foto">›</button><span class="zahl"></span></dialog>
+<script>
+const $=i=>document.getElementById(i),el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const num=n=>Number(n).toLocaleString("de-DE",{maximumFractionDigits:1}),web=u=>/^https:\/\//.test(u||"");
+let D=[],F={kind:"kauf",viertel:"",makler:"",sort:"neu"},M=new Set;
+try{M=new Set(JSON.parse(localStorage.getItem("gemerkt")||"[]"))}catch{}
+const ruhig=matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth";
+function zaehler(b,z,n){const f=()=>{const w=b.firstElementChild?.offsetWidth||1,g=parseFloat(getComputedStyle(b).columnGap)||0,am=b.scrollLeft+b.clientWidth>=b.scrollWidth-4,k=n();z.textContent=(am&&b.scrollLeft>4?k:Math.min(k,Math.round(b.scrollLeft/(w+g))+1))+" / "+k};b.addEventListener("scroll",()=>requestAnimationFrame(f),{passive:true});return f}
+const blaettern=(b,d)=>b.scrollBy({left:d*(b.firstElementChild?.offsetWidth||0),behavior:ruhig});
+function bild(u,alt){const i=el("img");i.loading="lazy";i.decoding="async";i.referrerPolicy="no-referrer";i.alt=alt;i.src=u;return i}
+const G=$("gross"),gb=G.querySelector(".bahn"),gz=G.querySelector(".zahl"),gf=zaehler(gb,gz,()=>gb.children.length);
+function gross(us,n,t){gb.replaceChildren(...us.map((u,i)=>bild(u,t+", Foto "+(i+1))));G.showModal();gb.scrollTo({left:n*gb.clientWidth,behavior:"instant"});gf()}
+$("zu").onclick=()=>G.close();G.querySelector(".v").onclick=()=>blaettern(gb,-1);G.querySelector(".n").onclick=()=>blaettern(gb,1);
+G.addEventListener("keydown",e=>{if(e.key==="ArrowRight"||e.key==="ArrowLeft"){e.preventDefault();blaettern(gb,e.key==="ArrowRight"?1:-1)}});
+function galerie(l){
+  const w=el("div","fotos"),leer=()=>w.replaceChildren(el("p","leer","Hier lassen sich keine Fotos einbinden. Ihr findet sie beim Makler."));
+  let us=(l.fotos||[]).filter(web);if(!us.length){leer();return w}
+  const b=el("div","bahn"),z=el("span","zahl"),f=zaehler(b,z,()=>us.length);
+  us.forEach((u,i)=>{const k=el("button"),g=bild(u,l.titel+", Foto "+(i+1));k.setAttribute("aria-label","Foto "+(i+1)+" groß zeigen");
+    g.onerror=()=>{us=us.filter(x=>x!==u);k.remove();us.length?f():leer()};k.onclick=()=>gross(us,us.indexOf(u),l.titel);k.append(g);b.append(k)});
+  w.append(b,z);z.textContent="1 / "+us.length;
+  if(us.length>1)[["v","‹",-1,"Vorheriges Foto"],["n","›",1,"Nächstes Foto"]].forEach(([c,x,d,a])=>{const p=el("button","pf "+c,x);p.setAttribute("aria-label",a);p.onclick=()=>blaettern(b,d);w.append(p)});
+  return w}
+function paar(c,ps){const d=el("dl",c);ps.forEach(([a,b])=>{const x=el("div");x.append(el("dt","",a),el("dd","",b));d.append(x)});return d}
+const preis=l=>l.preis!=null?num(l.preis)+" €":"Preis auf Anfrage";
+function karte(l){
+  const a=el("article"),k=el("div","kopf");a.append(galerie(l));
+  k.append(el("p","preis",l.preis==null&&l.kind==="miete"?"Preis siehe unten":preis(l)));
+  if(l.preis&&l.kind==="kauf")k.append(el("p","qmp",num(Math.round(l.preis/l.qm))+" €/m²"));
+  if(l.preis&&l.kind==="miete")k.append(el("p","qmp","im Monat"));
+  a.append(k,el("h2","",l.titel),paar("fakt",[["Fläche",num(l.qm)+" m²"],["Zimmer",num(l.zimmer)],["Balkon",l.balkon==="ja"?"Ja":l.balkon==="nein"?"Nein":"Unklar"]]));
+  const m=paar("mak",[["Makler",l.makler]]);a.append(m);
+  const i=el("p","info"),neu=!l.erstbestand&&Date.now()-new Date(l.gefunden)<3*864e5;
+  if(neu)i.append(el("span","tag","Neu"));if(l.status==="reserviert")i.append(el("span","tag","Reserviert"));
+  i.append([l.viertel,l.balkonText].filter(Boolean).join(" · "));a.append(i);
+  if(l.hinweis)a.append(el("p","info",l.hinweis));if(l.fotoHinweis&&l.fotos?.length)a.append(el("p","info","Fotos: "+l.fotoHinweis));
+  const t=el("div","akt"),s=el("button","",M.has(l.id)?"Gemerkt":"Merken");s.setAttribute("aria-pressed",M.has(l.id));
+  s.onclick=()=>{M.has(l.id)?M.delete(l.id):M.add(l.id);try{localStorage.setItem("gemerkt",JSON.stringify([...M]))}catch{}s.textContent=M.has(l.id)?"Gemerkt":"Merken";s.setAttribute("aria-pressed",M.has(l.id));if(F.sort==="merk")zeig()};
+  if(web(l.url)){const x=el("a","","Zum Exposé");x.href=l.url;x.target="_blank";x.rel="noopener noreferrer";t.append(x)}t.append(s);a.append(t);return a}
+function zeig(){
+  document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===F.kind));
+  const p=(a,b)=>(a.preis??1e12)-(b.preis??1e12),S=D.filter(l=>l.kind===F.kind&&l.status!=="weg"&&(!F.viertel||l.viertel===F.viertel)&&(!F.makler||l.makler===F.makler)&&(F.sort!=="merk"||M.has(l.id)))
+   .sort(F.sort==="preis"?p:F.sort==="qm"?(a,b)=>b.qm-a.qm:(a,b)=>String(b.gefunden).slice(0,10).localeCompare(String(a.gefunden).slice(0,10))||!!b.fotos?.length-!!a.fotos?.length||p(a,b));
+  $("zahl").textContent=S.length+(S.length===1?" Wohnung":" Wohnungen");
+  $("liste").replaceChildren(...(S.length?S.map(karte):[el("p","nix",F.sort==="merk"?"Noch nichts gemerkt. Tippt bei einer Wohnung auf „Merken“.":"Keine Wohnung passt zu dieser Auswahl. Wählt ein anderes Viertel oder einen anderen Makler.")]))}
+document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{F.kind=b.dataset.k;zeig()});
+["viertel","makler","sort"].forEach(i=>$(i).onchange=()=>{F[i]=$(i).value;zeig()});
+fetch("angebote.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+  D=j.angebote;for(const k of["viertel","makler"])[...new Set(D.filter(l=>l.status!=="weg").map(l=>l[k]))].sort((a,b)=>a.localeCompare(b,"de")).forEach(v=>$(k).append(new Option(v,v)));
+  $("stand").textContent="Ab 100 m² und 4 Zimmern. Stand: "+new Date(j.stand).toLocaleString("de-DE",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})+" Uhr";zeig()
+}).catch(()=>{$("zahl").textContent="Die Wohnungen laden nicht. Bitte die Seite neu öffnen."});
+</script>
+</body>
+</html>
