@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T21:24:30+01:00",
+ "stand": "2026-12-25T22:10:13+01:00",
  "angebote": [
   {
    "id": "aigner-44455",
@@ -370,6 +370,24 @@
     "https://www.azury.de/media/6926aa9e39530fa25f1bf8ea36b155195a34401a2924f8fd19c881105ec6ae44/Gemini_Generated_Image_4zhvq04zhvq04zhv.jpg?w=3840"
    ],
    "fotoHinweis": "Laut Dateinamen KI-bearbeitete oder KI-erzeugte Bilder"
+  },
+  {
+   "id": "betterhomes-320533",
+   "titel": "Möblierte Maisonette hinter dem Gasteig mit drei Balkonen",
+   "viertel": "Haidhausen",
+   "kind": "miete",
+   "zimmer": 4,
+   "qm": 130,
+   "preis": 4500,
+   "balkon": "ja",
+   "balkonText": "3 Balkone",
+   "makler": "Betterhomes",
+   "url": "https://www.immobilien.de/expose/10148024",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Warmmiete 5.100 €. Möbliert",
+   "fotos": []
   },
   {
    "id": "buchberger-zahreddin-meistersingerstr-81",
@@ -856,6 +874,24 @@
    "fotos": []
   },
   {
+   "id": "goldenhome-10122490",
+   "titel": "Gartenwohnung in Denning mit Sonnenterrasse und Souterrain",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 4.5,
+   "qm": 135,
+   "preis": 1390000,
+   "balkon": "ja",
+   "balkonText": "Terrasse und Garten",
+   "makler": "Golden Home",
+   "url": "https://www.immobilien.de/expose/10122490",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Vermutlich dieselbe Wohnung auch mit 118 m² für 1.290.000 € inseriert",
+   "fotos": []
+  },
+  {
    "id": "graf-8209",
    "titel": "Wohnen an der Isar, Maria-Theresia-Straße",
    "viertel": "Bogenhausen",
@@ -1010,6 +1046,60 @@
     "https://www.neubaukompass.de/pictures/dims3/S3/resize/768x2400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/30522312/dc13da4a-85a6-4ac8-828f-6d77f70447a2.jpg"
    ],
    "fotoHinweis": "Bilder des Neubauprojekts, nicht dieser Einheit"
+  },
+  {
+   "id": "homecompany-ag873854",
+   "titel": "Möblierter Altbau in Schwabing-West mit Balkon und Aufzug",
+   "viertel": "Schwabing",
+   "kind": "miete",
+   "zimmer": 4,
+   "qm": 115,
+   "preis": null,
+   "balkon": "ja",
+   "balkonText": "Balkon",
+   "makler": "HomeCompany München",
+   "url": "https://www.immobilien.de/expose/9312950",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Warmmiete 3.950 € zzgl. Strom. Möbliert, erst ab 1.10.2027 frei",
+   "fotos": []
+  },
+  {
+   "id": "homecompany-ag884350",
+   "titel": "Möblierte Souterrainwohnung mit Terrasse und Spa",
+   "viertel": "Maxvorstadt",
+   "kind": "miete",
+   "zimmer": 6,
+   "qm": 180,
+   "preis": null,
+   "balkon": "ja",
+   "balkonText": "Terrasse",
+   "makler": "HomeCompany München",
+   "url": "https://www.immobilien.de/expose/9773415",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Warmmiete 3.950 €. Souterrain, möbliert, sofort frei",
+   "fotos": []
+  },
+  {
+   "id": "homecompany-ag892881",
+   "titel": "Möblierte Dachmaisonette mit Dachterrasse und Holzofen",
+   "viertel": "Maxvorstadt",
+   "kind": "miete",
+   "zimmer": 4,
+   "qm": 120,
+   "preis": null,
+   "balkon": "ja",
+   "balkonText": "Dachterrasse",
+   "makler": "HomeCompany München",
+   "url": "https://www.immobilien.de/expose/9640099",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Warmmiete 4.950 €. Möbliert, sofort frei",
+   "fotos": []
   },
   {
    "id": "kpc-69126",
@@ -1300,6 +1390,29 @@
     "https://lehmannhueber.de/wp-content/uploads/immomakler/attachments/95bac1f8b25a354003266a45bc7e3031/73463-1200x800.webp",
     "https://lehmannhueber.de/wp-content/uploads/immomakler/attachments/95bac1f8b25a354003266a45bc7e3031/73465-1200x800.webp",
     "https://lehmannhueber.de/wp-content/uploads/immomakler/attachments/95bac1f8b25a354003266a45bc7e3031/73473-1200x799.webp"
+   ]
+  },
+  {
+   "id": "mondiano-1252307",
+   "titel": "Sanierte Hochparterrewohnung im Herzogpark mit Westbalkon",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 125,
+   "preis": 1590000,
+   "balkon": "ja",
+   "balkonText": "Westbalkon und kleiner Garten",
+   "makler": "Mondiano Immobilien",
+   "url": "https://wohnglueck.de/property/1252307",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Viertes Zimmer im Souterrain",
+   "fotos": [
+    "https://wohnglueck.de/sites/dnz/files/properties/k1704144/966273609.jpg?quality=75&v=1776629052&width=1200",
+    "https://wohnglueck.de/sites/dnz/files/properties/k1704144/1727966400868.jpg?quality=75&v=1776629052&width=1200",
+    "https://wohnglueck.de/sites/dnz/files/properties/k1704144/1727966400904.jpg?quality=75&v=1776629052&width=1200",
+    "https://wohnglueck.de/sites/dnz/files/properties/k1704144/1727966400922.jpg?quality=75&v=1776629052&width=1200"
    ]
   },
   {
@@ -1742,6 +1855,24 @@
    ]
   },
   {
+   "id": "spotlight-s-2463",
+   "titel": "Dachmaisonette in Oberföhring mit Balkon und Dachterrasse",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 114.6,
+   "preis": 710000,
+   "balkon": "ja",
+   "balkonText": "Balkon und Dachterrasse",
+   "makler": "Spotlight Real Estate",
+   "url": "https://www.immobilien.de/expose/10093765",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Bäder zu modernisieren, Stellplatz zusätzlich 20.000 €",
+   "fotos": []
+  },
+  {
    "id": "vonpoll-26391011",
    "titel": "5 Zimmer mit zwei Balkonen, 81675",
    "viertel": "Bogenhausen",
@@ -2052,6 +2183,46 @@
     "https://www.wangenheim.de/_next/image?url=https%3A%2F%2Fimages.propstack.de%2Fphotos%2FmWU97PRsMGrMBjjfkW4g3Ux3%2Fphoto%2FwqQwSV2eNLnffhvGY2fJoFtn%2Fbig_2026_10_12_DuW_300dpi-7.jpg&w=3840&q=75",
     "https://www.wangenheim.de/_next/image?url=https%3A%2F%2Fimages.propstack.de%2Fphotos%2FmWU97PRsMGrMBjjfkW4g3Ux3%2Fphoto%2Fx3gSvmRWT8Zz8Qpf9yAV7HfR%2Fbig_2026_10_12_DuW_300dpi-11.jpg&w=3840&q=75",
     "https://www.wangenheim.de/_next/image?url=https%3A%2F%2Fimages.propstack.de%2Fphotos%2FmWU97PRsMGrMBjjfkW4g3Ux3%2Fphoto%2FD4A2Vnw1KQSMVZj8mvwwrSRd%2Fbig_2026_10_12_DuW_300dpi-15.jpg&w=3840&q=75"
+   ]
+  },
+  {
+   "id": "wunderflats-6a633ae4",
+   "titel": "Altbau in der Holbeinstraße mit Stuck, Balkon und Terrasse",
+   "viertel": "Bogenhausen",
+   "kind": "miete",
+   "zimmer": 4,
+   "qm": 124,
+   "preis": null,
+   "balkon": "ja",
+   "balkonText": "Balkon und Terrasse",
+   "makler": "Wunderflats",
+   "url": "https://wunderflats.com/de/moebliertes-apartment/prachtvoller-altbau-traum-stuck-parkett-und-grosszuegige-raeume/6a633ae4f57056c5b4b885e3",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Warmmiete 5.200 €. Möbliert, sofort frei, 12 bis 24 Monate",
+   "fotos": [
+    "https://www.immobilo.de/img-service/g2jhzBAvHU4HjJ05Xvq0cPFzKYnqPVKeisULCA_WXAC63UluABm4TxwascxDkqwPXqGPTecXe_hEv5gMmg48YHooG5ENq62W4YqSkXeV8nwI;scale=1300x680"
+   ]
+  },
+  {
+   "id": "wunderflats-6ac10867",
+   "titel": "Möblierte Wohnung in der Kunigundenstraße mit Balkon",
+   "viertel": "Schwabing",
+   "kind": "miete",
+   "zimmer": 4,
+   "qm": 107,
+   "preis": null,
+   "balkon": "ja",
+   "balkonText": "Balkon",
+   "makler": "Wunderflats",
+   "url": "https://wunderflats.com/de/moebliertes-apartment/grosszuegige-wohnung-in-schwabing-or-3-schlafzimmer/6ac10867d4054ea97987cba9",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-25T22:20:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Warmmiete 3.950 €. Möbliert, erst ab 20.7.2027 frei, 3 bis 12 Monate",
+   "fotos": [
+    "https://wunderflats.com/api/file/download/6ac11105d4054ea97988c3b0"
    ]
   }
  ]

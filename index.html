@@ -102,15 +102,15 @@ function galerie(l){
   if(us.length>1)[["v","‹",-1,"Vorheriges Foto"],["n","›",1,"Nächstes Foto"]].forEach(([c,x,d,a])=>{const p=el("button","pf "+c,x);p.setAttribute("aria-label",a);p.onclick=()=>blaettern(b,d);w.append(p)});
   return w}
 function paar(c,ps){const d=el("dl",c);ps.forEach(([a,b])=>{const x=el("div");x.append(el("dt","",a),el("dd","",b));d.append(x)});return d}
-const preis=l=>l.preis!=null?num(l.preis)+" €":"Preis auf Anfrage";
+const warm=l=>{const t=l.kind==="miete"&&l.preis==null&&/(\d{1,2}\.\d{3}) €/.exec(l.hinweis||"");return t?+t[1].replace(".",""):null},preis=l=>l.preis!=null?num(l.preis)+" €":warm(l)?num(warm(l))+" €":"Preis auf Anfrage";
 const HERZ='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5.5 15.6 3 12.4 3 8.9 3 6.2 5.1 4 7.700 4c1.700 0 3.300.9 4.300 2.500C13 4.900 14.600 4 16.300 4 18.900 4 21 6.200 21 8.900c0 3.500-2.500 6.700-9 11.600z"/></svg>';
 function knopf(){const n=D.filter(l=>l.status!=="weg"&&M.has(l.id)).length;$("ml").innerHTML=HERZ;$("ml").append(F.merk?"Alle Wohnungen zeigen":"Merkliste ("+n+")");$("ml").setAttribute("aria-pressed",F.merk)}
 $("ml").onclick=()=>{F.merk=!F.merk;document.querySelector(".bar").hidden=F.merk;zeig();scrollTo({top:0,behavior:"instant"})};
 function karte(l){
   const a=el("article"),k=el("div","kopf");a.append(galerie(l));
-  k.append(el("p","preis",l.preis==null&&l.kind==="miete"?"Preis siehe unten":preis(l)));
+  k.append(el("p","preis",preis(l)));
   if(l.preis&&l.kind==="kauf")k.append(el("p","qmp",num(Math.round(l.preis/l.qm))+" €/m²"));
-  if(l.preis&&l.kind==="miete")k.append(el("p","qmp","im Monat"));
+  if(l.preis&&l.kind==="miete")k.append(el("p","qmp","im Monat"));else if(warm(l))k.append(el("p","qmp","im Monat, inkl. Nebenkosten"));
   a.append(k,el("h2","",l.titel),paar("fakt",[["Fläche",num(l.qm)+" m²"],["Zimmer",num(l.zimmer)],["Balkon",l.balkon==="ja"?"Ja":l.balkon==="nein"?"Nein":"Unklar"]]));
   const m=paar("mak",[["Makler",l.makler]]);a.append(m);
   const i=el("p","info"),neu=!l.erstbestand&&Date.now()-new Date(l.gefunden)<3*864e5;
@@ -122,7 +122,7 @@ function karte(l){
   if(web(l.url)){const x=el("a","","Zum Exposé");x.href=l.url;x.target="_blank";x.rel="noopener noreferrer";t.append(x);a.append(t)}a.append(s);return a}
 function zeig(){
   document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===F.kind));
-  const p=(a,b)=>(a.preis??1e12)-(b.preis??1e12),S=D.filter(l=>l.status!=="weg"&&(F.merk?M.has(l.id):l.kind===F.kind&&(!F.viertel||l.viertel===F.viertel)&&(!F.makler||l.makler===F.makler)))
+  const p=(a,b)=>(a.preis??warm(a)??1e12)-(b.preis??warm(b)??1e12),S=D.filter(l=>l.status!=="weg"&&(F.merk?M.has(l.id):l.kind===F.kind&&(!F.viertel||l.viertel===F.viertel)&&(!F.makler||l.makler===F.makler)))
    .sort(F.sort==="preis"?p:F.sort==="qm"?(a,b)=>b.qm-a.qm:(a,b)=>String(b.gefunden).slice(0,10).localeCompare(String(a.gefunden).slice(0,10))||!!b.fotos?.length-!!a.fotos?.length||p(a,b));
   knopf();$("zahl").textContent=S.length+(S.length===1?" Wohnung":" Wohnungen")+(F.merk?" auf deiner Merkliste":"");
   $("liste").replaceChildren(...(S.length?S.map(karte):[el("p","nix",F.merk?"Deine Merkliste ist noch leer. Tippe bei einer Wohnung auf das Herz, dann steht sie hier.":"Keine Wohnung passt zu dieser Auswahl. Wählt ein anderes Viertel oder einen anderen Makler.")]))}
