@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T19:21:03+00:00",
-  "vorherigerStand": "2026-12-26T18:34:28+00:00",
+  "stand": "2026-12-26T20:21:48+00:00",
+  "vorherigerStand": "2026-12-26T19:21:03+00:00",
   "basis": 125,
-  "neuImRadar": 19,
-  "liveBestaetigt": 93,
+  "neuImRadar": 20,
+  "liveBestaetigt": 94,
   "angebote": [
     {
       "id": "aigner-44455",
@@ -4064,6 +4064,30 @@
       "fotoHinweis": "Visualisierungen und Grundriss des Maklers.",
       "strasse": "Metzstraße",
       "liveGeprueft": "2026-12-26T19:21:03+00:00"
+    },
+    {
+      "id": "wangenheim-3428",
+      "titel": "Penthouse am Gärtnerplatz mit zwei Dachterrassen",
+      "viertel": "Ludwigsvorstadt-Isarvorstadt",
+      "kind": "kauf",
+      "zimmer": 5.5,
+      "qm": 289,
+      "preis": 4550000,
+      "balkon": "ja",
+      "balkonText": "Zwei Dachterrassen",
+      "makler": "Duken & v. Wangenheim",
+      "url": "https://www.wangenheim.de/detail/3428",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-26T21:20:51+01:00",
+      "erstbestand": false,
+      "strasse": "Gärtnerplatz",
+      "hinweis": "Wohnfläche gemäß Eckdaten des Maklers. Kaufpreis ohne separat aufgeführte Stellplätze.",
+      "fotos": [
+        "https://images.propstack.de/photos/mWU97PRsMGrMBjjfkW4g3Ux3/photo/MS4RWWbPLpySyK1eDt67W6en/big_2026_07_30_DuW_300dpi_ret.jpg",
+        "https://images.propstack.de/photos/mWU97PRsMGrMBjjfkW4g3Ux3/photo/Jm2yzfN66YBRaNYFBXKnufLV/big_2026_07_30_DuW_300dpi-10.jpg",
+        "https://images.propstack.de/photos/mWU97PRsMGrMBjjfkW4g3Ux3/photo/i1bSQHKsK3e7vU2sVXfKoWhU/big_2026_07_30_DuW_300dpi-12.jpg"
+      ],
+      "liveGeprueft": "2026-12-26T20:20:58+00:00"
     }
   ]
 }
