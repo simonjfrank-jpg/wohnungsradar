@@ -1,1325 +1,711 @@
 {
-  "stand": "2026-12-26T18:21:25+00:00",
-  "quote": "Bisher: 2 von 411 Stufe-1-Maklern vollständig gelesen; 61 versucht (48 nicht lesbar). 16 Sammelseiten seit dem Erstlauf versucht.",
-  "brokerTotal": 2557,
-  "brokerAttempted": 131,
-  "missingSites": 1125,
-  "tierCounts": {
-    "1": 411,
-    "2": 1018,
-    "3": 1128
+  "stand": "2026-12-26T18:52:08+00:00",
+  "started": "2026-12-26T18:46:28+00:00",
+  "quote": "Letzter Lauf: 25 von 408 Hauptquellen versucht, 0 vollständig, 9 teilweise, 16 nicht lesbar.",
+  "cohorts": {
+    "Hauptliste": {
+      "total": 408,
+      "attempted": 25,
+      "full": 0,
+      "partial": 9,
+      "unreadable": 16,
+      "notThisRun": 383,
+      "noSite": 0,
+      "neverAttempted": 328,
+      "historicallyAttempted": 80
+    },
+    "Erweiterte Liste": {
+      "total": 2146,
+      "attempted": 28,
+      "full": 1,
+      "partial": 2,
+      "unreadable": 25,
+      "notThisRun": 2118,
+      "noSite": 1125,
+      "neverAttempted": 927,
+      "historicallyAttempted": 94
+    },
+    "Bei der Suche ergänzt": {
+      "total": 3,
+      "attempted": 0,
+      "full": 0,
+      "partial": 0,
+      "unreadable": 0,
+      "notThisRun": 3,
+      "noSite": 0,
+      "neverAttempted": 3,
+      "historicallyAttempted": 0
+    }
   },
-  "detailsOpened": 400,
-  "detailsParsed": 295,
+  "listPageAttempts": 63,
+  "leadLinks": 445,
+  "newListings": 0,
   "brokers": [
     {
-      "name": "1toall Gmbh Strategische Immobilienlösungen",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "A. Thyssen Immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "ASF Relocation München",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:52+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "ASM Immobilien e. K. Andreas Schulz-Moll",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Absolut Gastronomie Immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Advantum Real Estate Investment Gmbh",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Agentur Für Immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
       "name": "Aigner",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:33+00:00",
-      "reads": 0,
-      "listed": null,
-      "note": "Übersicht konnte nach Ablehnen optionaler Cookies keine Immobilien anzeigen. Einzelne Hinweise vorliegend, keine Abdeckung."
-    },
-    {
-      "name": "All-Terraring Immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Alma Immobilien GmbH",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Alphaus Immobilien",
-      "tier": 1,
+      "url": "https://aigner-immobilien.de/immobilien/",
+      "cohort": "Hauptliste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": 38,
+      "attempted": "2026-12-26T18:47:54+00:00",
+      "full": null,
+      "reads": 340,
       "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
+      "note": "340 eindeutige Karten im Browser, darunter andere Regionen und Objektarten; Gesamtzahl der aktiven Zielangebote nicht ausgewiesen."
     },
     {
-      "name": "Alsaol Immobilien",
-      "tier": 1,
+      "name": "Quelle 02",
+      "url": null,
+      "cohort": "Hauptliste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 03",
+      "url": null,
+      "cohort": "Hauptliste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 04",
+      "url": null,
+      "cohort": "Hauptliste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 05",
+      "url": null,
+      "cohort": "Hauptliste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 06",
+      "url": null,
+      "cohort": "Hauptliste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 07",
+      "url": null,
+      "cohort": "Hauptliste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 08",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:10:50+00:00",
-      "reads": 11,
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
+      "reads": 4,
       "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
+      "note": null
     },
     {
-      "name": "Am Objekt Immobilien",
-      "tier": 1,
+      "name": "Quelle 09",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:50+00:00",
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "Andrea Klein Immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:51+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Angelika Sagstetter Immobilienmaklerin",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:51+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Anncarolina Real Estate Gmbh",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:51+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Arge-immo Gmbh",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:52+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Ariston Real Estate",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:52+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Arotal Immobilien & Investment",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:52+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Asfalon Immobilien Nierlich Stefan Immobilienmakler",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Auctiora Projektmanagement GmbH",
-      "tier": 1,
+      "name": "Citigrund",
+      "url": "https://citigrund.de/immobilienangebote/",
+      "cohort": "Hauptliste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:19:51+00:00",
-      "reads": 7,
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
+      "reads": 97,
       "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
+      "note": "97 Objektlinks auf der öffentlichen Übersicht. Sichtbare Zielviertelkarten geprüft; kein passendes Angebot auf diesen Karten."
     },
     {
-      "name": "Aurana Deutsche Immobilien / Lizenzpartner",
-      "tier": 1,
+      "name": "Quelle 11",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
+      "attempted": "2026-12-26T18:46:36+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "Aventin Real Estate",
-      "tier": 1,
+      "name": "Quelle 12",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
+      "attempted": "2026-12-26T18:46:37+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "Avita Immobilien e.K.",
-      "tier": 1,
+      "name": "Quelle 13",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
+      "attempted": "2026-12-26T18:46:37+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
+      "note": null
     },
     {
-      "name": "Azury Living",
-      "tier": 1,
+      "name": "Quelle 14",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
+      "attempted": "2026-12-26T18:46:37+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "B.g.l. Betreuungsgesellschaft Für Liegenschaften Mbh",
-      "tier": 1,
+      "name": "Quelle 15",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
+      "attempted": "2026-12-26T18:46:37+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "BPL Immobilien",
-      "tier": 1,
-      "state": "teilweise",
-      "attempted": "2026-12-26T18:19:23+00:00",
-      "reads": 8,
-      "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
-    },
-    {
-      "name": "Bani Immobilien",
-      "tier": 1,
+      "name": "Quelle 16",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
+      "note": null
     },
     {
-      "name": "Bartsch Immobilien",
-      "tier": 1,
-      "state": "teilweise",
-      "attempted": "2026-12-26T17:19:51+00:00",
-      "reads": 15,
-      "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
-    },
-    {
-      "name": "Basic Real Estate",
-      "tier": 1,
+      "name": "Quelle 17",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:52+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "Bastian Runge Immobilien",
-      "tier": 1,
+      "name": "Quelle 18",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:52+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "Bavaria & Cie Immobilien",
-      "tier": 1,
+      "name": "Quelle 19",
+      "url": null,
+      "cohort": "Hauptliste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:52+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Bayerische Hausbau",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:52+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bayerische Immobilien Management GmbH",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bayern Boden Gmbh",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bayern Immobilien",
-      "tier": 1,
-      "state": "teilweise",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": 1,
-      "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
-    },
-    {
-      "name": "Bayern Projekt Gmbh",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bayernimmo - Bayerische Landesbank Immobilien-beteiligungs- Gmbh & Co. Kg",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bayernwerte Immobilien",
-      "tier": 1,
-      "state": "teilweise",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": 24,
-      "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
-    },
-    {
-      "name": "Bayhaus Immobilien Gmbh",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Beka Immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Besthomes Immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Blm Immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bloom Yard (Blumenauer)",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Blue Chip Investment",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Blue Wave Immobilien Gmbh",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:22+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bodenwert Immobilien Ag",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:23+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Boos Immobilien Management GmbH",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:23+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bornstein Real Estate Ek",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:23+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Bosseler & Abeking",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:23+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Brainwell Real Estate",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:24+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Brodt & Zaidman Immobilienbesitzgemeinschaft",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:24+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Duken & v. Wangenheim",
-      "tier": 1,
-      "state": "vollständig",
-      "attempted": "2026-12-26T17:19:33+00:00",
-      "reads": 53,
-      "listed": 53,
-      "note": "Öffentlicher Wohnungsfilter: Kauf 35 von 35, Miete 18 von 18 nach Mehr anzeigen. Zwei relevante Projektübersichten mit 5 und 14 Einheiten gelesen. Die Projektwerte Wohn-/Nutzfläche ersetzen keine Wohnfläche pro Exposé."
+      "note": null
     },
     {
       "name": "Engel & Völkers",
-      "tier": 1,
-      "state": "vollständig",
-      "attempted": "2026-12-26T17:19:33+00:00",
-      "reads": 121,
-      "listed": 121,
-      "note": "Öffentliche Münchner Wohnungslisten: Kauf 109 von 109 eindeutigen Karten (35 + 35 + 35 + 4), Miete 12 von 12. Zusätzlich Zielviertel-Unterseiten gelesen."
-    },
-    {
-      "name": "Firstplace Immobilien",
-      "tier": 1,
+      "url": "https://www.engelvoelkers.com/de/de/immobilien/res/kaufen/wohnung/bayern/muenchen",
+      "cohort": "Hauptliste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:21:03+00:00",
+      "attempted": "2026-12-26T18:46:29+00:00",
+      "full": "2026-12-26T17:19:33+00:00",
       "reads": null,
       "listed": null,
-      "note": "Eigene Webseite gefunden; Umfang der öffentlichen Kauf- und Mietangebote nicht bestätigt."
+      "note": "Öffentliche Münchner Angebotsseiten gelesen. Vollständiger Seitenabgleich stammt aus einem früheren Lauf."
     },
     {
       "name": "Graf",
-      "tier": 1,
+      "url": "https://www.grafimmo.de/angebote/wohnung-kaufen/",
+      "cohort": "Hauptliste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:19:33+00:00",
-      "reads": 8,
+      "attempted": "2026-12-26T18:46:30+00:00",
+      "full": null,
+      "reads": null,
       "listed": null,
-      "note": "Kaufübersicht und Mietangebote lesbar; weitere Kaufseiten nicht vollständig geprüft."
+      "note": "Öffentliche Angebotsseiten gelesen; keine geprüfte Vollständigkeit."
+    },
+    {
+      "name": "RE/MAX",
+      "url": "https://www.remax.de/de/1065-4775-dm",
+      "cohort": "Hauptliste",
+      "state": "teilweise",
+      "attempted": "2026-12-26T18:50:16+00:00",
+      "full": null,
+      "reads": 1,
+      "listed": null,
+      "note": "Ein öffentliches Original-Exposé gelesen; anschließender Abruf zeigte eine Sicherheitsprüfung. Keine vollständige Angebotsübersicht."
     },
     {
       "name": "Riedel",
-      "tier": 1,
+      "url": "https://www.riedel-immobilien.de/immobilien/miete/",
+      "cohort": "Hauptliste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:19:33+00:00",
-      "reads": 525,
-      "listed": null,
-      "note": "525 eindeutige Objektlinks über mehrere Viertel- und Folgeseiten, einschließlich vermarkteter Referenzen. Keine ausgewiesene Gesamtzahl aktiver Wohnungen; weitere Prüfrunde offen."
-    },
-    {
-      "name": "apollo real estate GmbH",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:51+00:00",
+      "attempted": "2026-12-26T18:46:29+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
+      "note": "Mietliste und öffentliche Viertelseiten gelesen; keine bestätigte Gesamtsumme aktiver Wohnungen."
     },
     {
-      "name": "asgari immobilien",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "b&b Immobilienhaus",
-      "tier": 1,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:51+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "von Poll",
-      "tier": 1,
+      "name": "VON POLL",
+      "url": "https://www.von-poll.com/de/wohnung-kaufen/muenchen",
+      "cohort": "Hauptliste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:19:33+00:00",
-      "reads": 72,
-      "listed": null,
-      "note": "Vier Kaufseiten und erste Mietübersicht; Umland und Wiederholungen enthalten."
-    },
-    {
-      "name": "111 Immobilien Kunth I-A-S-GmbH",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:52+00:00",
+      "attempted": "2026-12-26T18:46:30+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": "Öffentliche Angebotsseiten lesbar; Varianten einzeln mit dem Bestand abgeglichen."
     },
     {
-      "name": "1A-Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:52+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "1a Liegenschaften",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:52+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "1a Retail Gmbh",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:52+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "2001 ATN Umzug München",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "3BAU",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "4-RED",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "7days UG",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "A + O Immobilien GmbH",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "A&O Wohnbau",
-      "tier": 2,
+      "name": "Duken & v. Wangenheim",
+      "url": "https://www.wangenheim.de/immobilien",
+      "cohort": "Hauptliste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:10:54+00:00",
-      "reads": 9,
-      "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
-    },
-    {
-      "name": "A-Z Immoservice",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:54+00:00",
+      "attempted": "2026-12-26T18:46:30+00:00",
+      "full": "2026-12-26T17:19:33+00:00",
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": "Öffentliche Übersicht gelesen. Vollständiger Seitenabgleich stammt aus einem früheren Lauf."
     },
     {
-      "name": "A. Eissfeldt Unternehmensgruppe - Immobilien",
-      "tier": 2,
+      "name": "Quelle 26",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:53+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
+      "note": null
     },
     {
-      "name": "ABC Immobilien",
-      "tier": 2,
+      "name": "Quelle 27",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:54+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "ACC Immobilien Consulting - München",
-      "tier": 2,
+      "name": "Quelle 28",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:54+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
+      "note": null
     },
     {
-      "name": "ACCUMULATA Real Estate Group",
-      "tier": 2,
+      "name": "Quelle 29",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:55+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "ACKERMANN Hausverwaltung GmbH",
-      "tier": 2,
+      "name": "Quelle 30",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:54+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "ADM Immobilien",
-      "tier": 2,
+      "name": "Quelle 31",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:54+00:00",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "AHE Immobilien GmbH & Co",
-      "tier": 2,
+      "name": "Quelle 32",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:38+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 33",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:39+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 34",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:39+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 35",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:39+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 36",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:39+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 37",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:39+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 38",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:39+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 39",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:40+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 40",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:40+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 41",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:40+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 42",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:40+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 43",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:40+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 44",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:40+00:00",
+      "full": null,
+      "reads": null,
+      "listed": null,
+      "note": null
+    },
+    {
+      "name": "Quelle 45",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:19:55+00:00",
-      "reads": 10,
-      "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
-    },
-    {
-      "name": "AIV GmbH Angewandte Ingenieur-Vermessung",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:55+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "ALLTRUST Vermögensverwaltung",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:56+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "ANbiente Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:25+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "AP - Immobilien GmbH",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:27+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "ARRES GmbH - Real Estate Services",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:28+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Abahji Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:54+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Acco Real",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:54+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Accom Gmbh & Co",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:10:55+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Accurat Haus + Grund Gmbh Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Achatz Immoinvest Gmbh",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:53+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Achmüller Immobilien",
-      "tier": 2,
-      "state": "teilweise",
-      "attempted": "2026-12-26T17:19:53+00:00",
-      "reads": 3,
-      "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
-    },
-    {
-      "name": "Adami Immobilien",
-      "tier": 2,
-      "state": "teilweise",
-      "attempted": "2026-12-26T17:19:54+00:00",
+      "attempted": "2026-12-26T18:46:41+00:00",
+      "full": null,
       "reads": 4,
       "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
+      "note": null
     },
     {
-      "name": "Adria Immoinvest",
-      "tier": 2,
+      "name": "Quelle 46",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:54+00:00",
+      "attempted": "2026-12-26T18:46:41+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
-      "name": "Agathenhof Immobilien",
-      "tier": 2,
-      "state": "teilweise",
-      "attempted": "2026-12-26T17:19:54+00:00",
-      "reads": 3,
-      "listed": null,
-      "note": "Übersicht enthält Objektlinks; Vollständigkeit und Exposés noch nicht verifiziert."
-    },
-    {
-      "name": "Agentur 9",
-      "tier": 2,
+      "name": "Quelle 47",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:55+00:00",
+      "attempted": "2026-12-26T18:46:41+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
+      "note": null
     },
     {
-      "name": "Agilis AssetManagers GmbH",
-      "tier": 2,
+      "name": "Quelle 48",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:55+00:00",
+      "attempted": "2026-12-26T18:46:41+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
+      "note": null
     },
     {
-      "name": "Ahlstich Jürgen Hausverwaltung",
-      "tier": 2,
+      "name": "Quelle 49",
+      "url": null,
+      "cohort": "Erweiterte Liste",
       "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:55+00:00",
+      "attempted": "2026-12-26T18:46:41+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "AkuRat Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:55+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Alessandro Nesci",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:55+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Alfa Verwaltungsgesellschaft",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:56+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Alfred Kellerer",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:56+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Allegra",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:56+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Alles Immo",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:56+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Alpha IC GmbH",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:56+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Alpha Projektpartner Gmbh & Co. Kg",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:57+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Alpha Properties",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:24+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Alpha job Zeitarbeit GmbH",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:57+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Alro Vermietung Gmbh",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:24+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Altbauperle",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:24+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Ambiente Immobilien Roland Fußeder",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:24+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Ami",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:24+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Ammann & Thalhammer",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:25+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Andreas Hage Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:25+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Angularis Gmbh",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:26+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Animare-Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:26+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Anker Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:26+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Annamaria Lechner Immobilien",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:26+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Antalya Living",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:26+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Anton Schmiedl",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:27+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Argentum Gmbh & Co",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:27+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Arno Hallweger Dipl.-Ing. Architekt ö.b.u.v. Gutachter für Immobilienbewertung",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:27+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Arnold",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:27+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Arnulfbogen",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:27+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Art-Invest PCS Center GmbH & Co",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:28+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "Artemis Real Asset Management Gmbh",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:28+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
-    },
-    {
-      "name": "As - Real Estate Consulting",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:28+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Öffentliche Übersicht nicht abrufbar."
-    },
-    {
-      "name": "Asal Wohnbau Gmbh & Co. Kg",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T18:19:28+00:00",
-      "reads": null,
-      "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": null
     },
     {
       "name": "KLN Immobilien",
-      "tier": 2,
+      "url": "https://kln-immobilien.de/verkauf-2/",
+      "cohort": "Erweiterte Liste",
       "state": "teilweise",
-      "attempted": "2026-12-26T17:19:33+00:00",
-      "reads": 30,
-      "listed": null,
-      "note": "Verkaufs- und Mietunterseiten gelesen; Archive und offene Angebote gemischt, keine belastbare Gesamtsumme veröffentlicht."
-    },
-    {
-      "name": "Ärztlicher Kreis- und Bezirksverband München",
-      "tier": 2,
-      "state": "nicht lesbar",
-      "attempted": "2026-12-26T17:19:54+00:00",
+      "attempted": "2026-12-26T18:46:30+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Keine auswertbare oder eindeutig vollständige Angebotsübersicht auf dieser Seite."
+      "note": "Öffentliche Kauf- und Mietseiten gelesen; Angebot und Referenzen nicht durchgehend trennbar."
     },
     {
-      "name": "1 Grund mehr",
-      "tier": 3,
-      "state": "teilweise",
-      "attempted": "2026-12-26T18:21:02+00:00",
-      "reads": 12,
+      "name": "Quelle 51",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:42+00:00",
+      "full": null,
+      "reads": null,
       "listed": null,
-      "note": "Kaufliste mit 8 und Mietliste mit 4 sichtbaren Kennungen einschließlich vermarkteter Objekte geprüft; kein passendes aktives Angebot. Keine Gesamtzahl ausgewiesen."
+      "note": null
     },
     {
       "name": "111 Immobilien Kunth",
-      "tier": 3,
+      "url": "https://www.immobilien-kunth.de/",
+      "cohort": "Erweiterte Liste",
       "state": "vollständig",
-      "attempted": "2026-12-26T18:20:20+00:00",
+      "attempted": "2026-12-26T18:46:56+00:00",
+      "full": "2026-12-26T18:46:56+00:00",
       "reads": 38,
       "listed": 38,
-      "note": "Öffentliche Wohnungsliste: Kauf 26/26, Wohn-Miete 12/12."
+      "note": "38 eindeutige Kauf- und Mietangebote nach Abgleich der Folgeseiten."
     },
     {
-      "name": "1870 Villenbau",
-      "tier": 3,
-      "state": "teilweise",
-      "attempted": "2026-12-26T18:19:56+00:00",
+      "name": "Quelle 53",
+      "url": null,
+      "cohort": "Erweiterte Liste",
+      "state": "nicht lesbar",
+      "attempted": "2026-12-26T18:46:42+00:00",
+      "full": null,
       "reads": null,
       "listed": null,
-      "note": "Projektseite geprüft; derzeit keine vollständige öffentliche Wohnungsliste bestätigt."
+      "note": null
     }
   ],
   "aggregators": [
     {
       "name": "immobilien.de",
-      "url": "https://www.immobilien.de/kaufen/wohnung/muenchen/?flaeche_von=100&zimmer_von=4",
-      "reads": null,
-      "listed": null,
       "state": "nicht lesbar",
-      "note": "Öffentliche Liste nicht lesbar."
+      "url": "https://www.immobilien.de/kaufen/wohnung/muenchen/?flaeche_von=100&zimmer_von=4"
     },
     {
       "name": "immobilien.de",
-      "url": "https://www.immobilien.de/mieten/wohnung/muenchen/?flaeche_von=100&zimmer_von=4",
-      "reads": null,
-      "listed": null,
       "state": "nicht lesbar",
-      "note": "Öffentliche Liste nicht lesbar."
+      "url": "https://www.immobilien.de/mieten/wohnung/muenchen/?flaeche_von=100&zimmer_von=4"
     },
     {
       "name": "nestoria.de",
-      "url": "https://www.nestoria.de/immobilien/kaufen/bogenhausen_muenchen",
-      "reads": null,
-      "listed": null,
       "state": "nicht lesbar",
-      "note": "Öffentliche Liste nicht lesbar."
+      "url": "https://www.nestoria.de/immobilien/kaufen/bogenhausen_muenchen"
     },
     {
       "name": "nestoria.de",
-      "url": "https://www.nestoria.de/immobilien/kaufen/maxvorstadt",
-      "reads": null,
-      "listed": null,
       "state": "nicht lesbar",
-      "note": "Öffentliche Liste nicht lesbar."
+      "url": "https://www.nestoria.de/immobilien/kaufen/maxvorstadt"
     },
     {
       "name": "nestoria.de",
-      "url": "https://www.nestoria.de/immobilien/kaufen/zentrum_muenchen",
-      "reads": null,
-      "listed": null,
       "state": "nicht lesbar",
-      "note": "Öffentliche Liste nicht lesbar."
+      "url": "https://www.nestoria.de/immobilien/kaufen/zentrum_muenchen"
     },
     {
       "name": "nestoria.de",
-      "url": "https://www.nestoria.de/wohnung/kaufen/schwabing-ost/zimmer-4",
-      "reads": null,
-      "listed": null,
       "state": "nicht lesbar",
-      "note": "Öffentliche Liste nicht lesbar."
+      "url": "https://www.nestoria.de/wohnung/kaufen/schwabing-ost/zimmer-4"
     },
     {
       "name": "nestoria.de",
-      "url": "https://www.nestoria.de/immobilien/mieten/bogenhausen_muenchen",
-      "reads": null,
-      "listed": null,
       "state": "nicht lesbar",
-      "note": "Öffentliche Liste nicht lesbar."
+      "url": "https://www.nestoria.de/immobilien/mieten/bogenhausen_muenchen"
     },
     {
       "name": "immobilo.de",
-      "url": "https://www.immobilo.de/kaufen/wohnung/muenchen-schwabing",
-      "reads": 124,
-      "listed": 119,
       "state": "teilweise",
-      "note": "Linkkandidaten aus öffentlichen Ergebnisseiten, keine Makler-Exposébestätigung. Folgeseiten oder Zählabgleich offen."
+      "url": "https://www.immobilo.de/kaufen/wohnung/muenchen-schwabing"
     },
     {
       "name": "immobilo.de",
-      "url": "https://www.immobilo.de/mieten/wohnung/muenchen-schwabing/4-zimmer",
-      "reads": 7,
-      "listed": 3,
       "state": "teilweise",
-      "note": "Linkkandidaten aus öffentlichen Ergebnisseiten, keine Makler-Exposébestätigung. Folgeseiten oder Zählabgleich offen."
+      "url": "https://www.immobilo.de/mieten/wohnung/muenchen-schwabing/4-zimmer"
     },
     {
       "name": "neubaukompass.de",
-      "url": "https://www.neubaukompass.de/neubau-immobilien/muenchen-bogenhausen/eigentumswohnung/",
-      "reads": null,
-      "listed": null,
       "state": "nicht lesbar",
-      "note": "Öffentliche Liste nicht lesbar."
+      "url": "https://www.neubaukompass.de/neubau-immobilien/muenchen-bogenhausen/eigentumswohnung/"
     },
     {
       "name": "immobilo.de",
-      "url": "https://www.immobilo.de/kaufen/wohnung/muenchen-bogenhausen",
-      "reads": 104,
-      "listed": 481,
       "state": "teilweise",
-      "note": "Linkkandidaten aus öffentlichen Ergebnisseiten, keine Makler-Exposébestätigung. Folgeseiten oder Zählabgleich offen."
+      "url": "https://www.immobilo.de/kaufen/wohnung/muenchen-bogenhausen"
     },
     {
       "name": "immobilo.de",
-      "url": "https://www.immobilo.de/mieten/wohnung/muenchen-bogenhausen/4-zimmer",
-      "reads": 24,
-      "listed": 23,
       "state": "teilweise",
-      "note": "Linkkandidaten aus öffentlichen Ergebnisseiten, keine Makler-Exposébestätigung. Folgeseiten oder Zählabgleich offen."
+      "url": "https://www.immobilo.de/mieten/wohnung/muenchen-bogenhausen/4-zimmer"
     },
     {
       "name": "immobilo.de",
-      "url": "https://www.immobilo.de/kaufen/wohnung/muenchen-maxvorstadt",
-      "reads": 90,
-      "listed": 146,
       "state": "teilweise",
-      "note": "Linkkandidaten aus öffentlichen Ergebnisseiten, keine Makler-Exposébestätigung. Folgeseiten oder Zählabgleich offen."
+      "url": "https://www.immobilo.de/kaufen/wohnung/muenchen-maxvorstadt"
     },
     {
       "name": "immobilo.de",
-      "url": "https://www.immobilo.de/mieten/wohnung/muenchen-maxvorstadt/4-zimmer",
-      "reads": 12,
-      "listed": 11,
       "state": "teilweise",
-      "note": "Linkkandidaten aus öffentlichen Ergebnisseiten, keine Makler-Exposébestätigung. Folgeseiten oder Zählabgleich offen."
+      "url": "https://www.immobilo.de/mieten/wohnung/muenchen-maxvorstadt/4-zimmer"
     },
     {
       "name": "immobilo.de",
-      "url": "https://www.immobilo.de/kaufen/wohnung/muenchen-haidhausen",
-      "reads": 87,
-      "listed": 83,
       "state": "teilweise",
-      "note": "Linkkandidaten aus öffentlichen Ergebnisseiten, keine Makler-Exposébestätigung. Folgeseiten oder Zählabgleich offen."
+      "url": "https://www.immobilo.de/kaufen/wohnung/muenchen-haidhausen"
     },
     {
       "name": "immobilo.de",
-      "url": "https://www.immobilo.de/mieten/wohnung/muenchen-haidhausen/4-zimmer",
-      "reads": 17,
-      "listed": 12,
       "state": "teilweise",
-      "note": "Linkkandidaten aus öffentlichen Ergebnisseiten, keine Makler-Exposébestätigung. Folgeseiten oder Zählabgleich offen."
+      "url": "https://www.immobilo.de/mieten/wohnung/muenchen-haidhausen/4-zimmer"
     }
-  ]
+  ],
+  "onceChecked": 174
 }
