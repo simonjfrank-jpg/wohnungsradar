@@ -64,6 +64,7 @@ h2{font-size:18px;font-weight:700;margin-top:6px}
 .akt>*{flex:1;min-height:44px;border-radius:6px;border:1px solid var(--ink);display:grid;place-items:center;font-weight:600;background:none;text-decoration:none;color:inherit;cursor:pointer;padding:6px 10px}
 .akt a{background:var(--ink);color:var(--bg)}
 article{position:relative}
+.neu{position:absolute;top:12px;left:10px;z-index:1;background:light-dark(#ad2417,#b93224);color:#fff;font-size:16px;font-weight:800;line-height:1.3;border-radius:4px;padding:3px 10px;pointer-events:none}
 .herz{position:absolute;top:8px;right:calc(7% + 8px);width:48px;height:48px;border:0;border-radius:50%;background:#fffffff0;display:grid;place-items:center;cursor:pointer;z-index:1;box-shadow:0 1px 4px #0005}
 .herz svg,#ml svg{width:26px;height:26px;fill:none;stroke:#1d1a14;stroke-width:2;stroke-linejoin:round}
 .herz[aria-pressed=true] svg{fill:#d3281a;stroke:#d3281a}
@@ -120,15 +121,17 @@ const warm=l=>{const t=l.kind==="miete"&&l.preis==null&&/(\d{1,2}\.\d{3}) €/.e
 const HERZ='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5C5.5 15.6 3 12.4 3 8.9 3 6.2 5.1 4 7.700 4c1.700 0 3.300.9 4.300 2.500C13 4.900 14.600 4 16.300 4 18.900 4 21 6.200 21 8.900c0 3.500-2.500 6.700-9 11.600z"/></svg>';
 function knopf(){const n=D.filter(l=>l.status!=="weg"&&M.has(l.id)).length;$("ml").innerHTML=HERZ;$("ml").append(F.merk?"Alle Wohnungen zeigen":"Merkliste ("+n+")");$("ml").setAttribute("aria-pressed",F.merk)}
 $("ml").onclick=()=>{F.merk=!F.merk;document.querySelector(".bar").hidden=F.merk;zeig();scrollTo({top:0,behavior:"instant"})};
+// Neu = in den letzten 24 Stunden dazugekommen. Der Grundstock vom Aufbautag (25.12.2026) zählt nicht als neu.
+const START=new Date("2026-12-25T22:23:19+01:00"),istNeu=l=>{const g=new Date(l.gefunden);return g>START&&Date.now()-g<864e5};
 function karte(l){
-  const a=el("article"),k=el("div","kopf");a.append(galerie(l));
+  const a=el("article"),k=el("div","kopf");a.append(galerie(l));if(istNeu(l))a.append(el("span","neu","Neu"));
   k.append(el("p","preis",preis(l)));
   if(l.preis&&l.kind==="kauf")k.append(el("p","qmp",num(Math.round(l.preis/l.qm))+" €/m²"));
   if(l.preis&&l.kind==="miete")k.append(el("p","qmp","im Monat"));else if(warm(l))k.append(el("p","qmp","im Monat, inkl. Nebenkosten"));
   const h=el("h2","",l.titel);if(l._n)h.prepend(el("span","nr",l._n));a.id="a-"+l.id;a.append(k,h,paar("fakt",[["Fläche",num(l.qm)+" m²"],["Zimmer",num(l.zimmer)],["Balkon",l.balkon==="ja"?"Ja":l.balkon==="nein"?"Nein":"Unklar"]]));
   const m=paar("mak",[["Makler",l.makler]]);a.append(m);
-  const i=el("p","info"),neu=!l.erstbestand&&Date.now()-new Date(l.gefunden)<3*864e5;
-  if(neu)i.append(el("span","tag","Neu"));if(l.status==="reserviert")i.append(el("span","tag","Reserviert"));
+  const i=el("p","info");
+  if(l.status==="reserviert")i.append(el("span","tag","Reserviert"));
   i.append([l.viertel,l.balkonText].filter(Boolean).join(" · "));a.append(i);
   if(l.hinweis)a.append(el("p","info",l.hinweis));if(l.fotoHinweis&&l.fotos?.length)a.append(el("p","info","Fotos: "+l.fotoHinweis));
   const t=el("div","akt"),s=el("button","herz");s.innerHTML=HERZ;const hz=()=>{const j=M.has(l.id);s.setAttribute("aria-pressed",j);s.setAttribute("aria-label",(j?"Von der Merkliste entfernen: ":"Auf die Merkliste: ")+l.titel)};hz();
@@ -165,7 +168,7 @@ function zeig(){
   const p=(a,b)=>(a.preis??warm(a)??1e12)-(b.preis??warm(b)??1e12),S=D.filter(l=>l.status!=="weg"&&(F.merk?M.has(l.id):l.kind===F.kind&&(!F.viertel||l.viertel===F.viertel)&&(!F.makler||l.makler===F.makler)))
    .sort(F.sort==="preis"?p:F.sort==="qm"?(a,b)=>b.qm-a.qm:(a,b)=>String(b.gefunden).slice(0,10).localeCompare(String(a.gefunden).slice(0,10))||!!b.fotos?.length-!!a.fotos?.length||p(a,b));
   const einzeln=F.merk||!!F.viertel||S.length<=12;D.forEach(l=>l._n=0);if(einzeln)S.forEach((l,i)=>l._n=i+1);$("karte").hidden=!S.length;if(S.length)karteZeigen(S,einzeln);
-  knopf();$("zahl").textContent=S.length+(S.length===1?" Wohnung":" Wohnungen")+(F.merk?" auf deiner Merkliste":"");
+  knopf();$("zahl").textContent=S.length+(S.length===1?" Wohnung":" Wohnungen")+(S.some(istNeu)?", davon "+S.filter(istNeu).length+" neu":"")+(F.merk?" auf deiner Merkliste":"");
   $("liste").replaceChildren(...(S.length?S.map(karte):[el("p","nix",F.merk?"Deine Merkliste ist noch leer. Tippe bei einer Wohnung auf das Herz, dann steht sie hier.":"Keine Wohnung passt zu dieser Auswahl. Wählt ein anderes Viertel oder einen anderen Makler.")]))}
 document.querySelectorAll(".seg button").forEach(b=>b.onclick=()=>{F.kind=b.dataset.k;zeig()});
 ["viertel","makler","sort"].forEach(i=>$(i).onchange=()=>{F[i]=$(i).value;zeig()});
