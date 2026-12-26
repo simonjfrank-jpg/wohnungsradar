@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-25T22:22:33+01:00",
+ "stand": "2026-12-26T08:16:11+01:00",
  "angebote": [
   {
    "id": "aigner-44455",
@@ -521,6 +521,51 @@
    ]
   },
   {
+   "id": "ebro-immobilien-glockenbach-234",
+   "titel": "Penthouse im Glockenbachviertel",
+   "viertel": "Ludwigsvorstadt-Isarvorstadt",
+   "kind": "kauf",
+   "zimmer": 5,
+   "qm": 234,
+   "preis": 6200000,
+   "balkon": "offen",
+   "balkonText": "",
+   "makler": "Ebro Immobilien",
+   "url": "https://ebro-immobilien.de/kaufen/coming-soon-penthouse-im-glockenbachviertel",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Vorankündigung („Coming soon“), Termin nicht genannt. Balkon oder Terrasse nicht erwähnt",
+   "fotos": [
+    "https://ebro-immobilien.de/img/containers/assets/properties/hausansicht-01_quer_ick21-zum-kaufen.png/93b3c96edf8993bde51b556d4dc0d347/hausansicht-01_quer_ick21-zum-kaufen.jpg"
+   ]
+  },
+  {
+   "id": "ebro-immobilien-herzogpark-212",
+   "titel": "Garten-Maisonette über dem Herzogpark",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 6,
+   "qm": 212,
+   "preis": 2550000,
+   "balkon": "ja",
+   "balkonText": "Terrasse mit Garten und Dachterrasse (ca. 14 m²)",
+   "makler": "Ebro Immobilien",
+   "url": "https://ebro-immobilien.de/kaufen/stilvolle-garten-maisonette-ueber-dem-herzogpark",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Oberföhringer Straße. Verfügbarkeit im Exposé nicht genannt",
+   "fotos": [
+    "https://ebro-immobilien.de/img/containers/assets/properties/of77_aufsicht-garten-und-dachterrasse_mit-abtrennung.jpg/dfc40af7f33d921a0397a129543acdb7/of77_aufsicht-garten-und-dachterrasse_mit-abtrennung.webp",
+    "https://ebro-immobilien.de/img/containers/assets/properties/_dsc1046.jpg/d4328b7f3b1e877f6ff82c3aaaaa9791/_dsc1046.webp",
+    "https://ebro-immobilien.de/img/containers/assets/properties/_dsc1454-2.jpg/dc1ae4dbe453c19194d3048dc21b55cd/_dsc1454-2.webp",
+    "https://ebro-immobilien.de/img/containers/assets/properties/of77_gartenterrasse.jpg/5bc2635012f4515fede2efaaa18fb7cc/of77_gartenterrasse.webp",
+    "https://ebro-immobilien.de/img/containers/assets/properties/of77_wohnen-01-ohne-fell.jpg/b5502b13b42ad58e06515e3c82dddafc/of77_wohnen-01-ohne-fell.webp",
+    "https://ebro-immobilien.de/img/containers/assets/properties/of77_wohnbereich-ohne-fell.jpg/d32d66426866d810f8d90245e85a11c2/of77_wohnbereich-ohne-fell.webp"
+   ]
+  },
+  {
    "id": "egger-graf-242293",
    "titel": "Altbauetage in ruhiger Innenstadtlage",
    "viertel": "Altstadt-Lehel",
@@ -568,6 +613,106 @@
    "fotos": [
     "https://cdn.prod.website-files.com/6641d2ad9597cd4a15391939/6a18807b039f41b3248ee630_69fb4670223932a7f7bd2fc5_titelbild.jpeg"
    ]
+  },
+  {
+   "id": "emslander-oc032",
+   "titel": "Dachgeschoss ohne Schrägen in Johanneskirchen",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 106.5,
+   "preis": 749000,
+   "balkon": "ja",
+   "balkonText": "Dachterrasse nach Südwesten",
+   "makler": "Emslander & Company",
+   "url": "https://www.emslander-co.de/objekte/dachgeschoss-ohne-schraegen-4-zimmer-106-m%c2%b2-suedwest-terrasse/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Johanneskirchen. Ab sofort frei",
+   "fotos": [
+    "https://www.emslander-co.de/wp-content/uploads/2026/12/221ecee0-0219-4f9d-bcc5-c1df610ed6ae.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/12/5e1f2f35-95be-408e-ba8d-4ab4d2860e52.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/12/0f99b727-1edc-4ab9-bf5a-7a1ed9202b99.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/12/7bb4b50f-e201-48a5-8c17-d487e6d26292.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/12/b925fe8f-c10e-40e1-816c-3aa8e32cf4a3.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/12/7f258851-5592-42d8-9f36-faf7f253878b.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/12/e9de3394-76c2-4d98-9db2-df0b52c09563.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/12/43735ee9-7e2b-442f-89f9-9af5d0c2db45.jpg"
+   ]
+  },
+  {
+   "id": "emslander-vm3403",
+   "titel": "Neubau-Gartenwohnung in der Vollmannstraße",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 123,
+   "preis": 1639000,
+   "balkon": "ja",
+   "balkonText": "Terrasse mit Privatgarten",
+   "makler": "Emslander & Company",
+   "url": "https://www.emslander-co.de/objekte/neubau-45-zimmer-wohnung-mit-grossem-garten-terrasse/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Neubau, Vollmannstraße 34, Baujahr laut Exposé 2028. Titel nennt 4,5 Zimmer",
+   "fotos": [
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/e763f85d-7023-4fff-ab12-5c0066d6c767.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/4461950c-75ea-424f-b842-e9fc8b4457b8.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/1a480f77-6bc5-465f-b3a4-4fa942fa0ad4.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/1c8e1783-cb28-43a2-955c-7b2374e93a9f.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/d6aa5fda-7cdd-43b9-9f8e-2273025c130d.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/27d8507f-2c2e-4063-bfe7-3150bc9dddbd.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/24b9e701-6093-4c18-ba52-fd15e30923ad.jpg"
+   ],
+   "fotoHinweis": "Bilder des Neubauprojekts, noch nicht gebaut"
+  },
+  {
+   "id": "emslander-vollmannstr-126",
+   "titel": "Neubau-Maisonette unterm Dach, 5 Zimmer",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 5,
+   "qm": 125.8,
+   "preis": 1699000,
+   "balkon": "ja",
+   "balkonText": "Terrasse",
+   "makler": "Emslander & Company",
+   "url": "https://www.emslander-co.de/objekte/neubau-5-zimmer-maisonette-dachgeschosswohnung-mit-terrasse-2-ebenen-3-schlafzimmer-2-baeder/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Neubau, Vollmannstraße 34, Baujahr 2027 oder 2028. Eckdaten aus der Übersicht, das Exposé war nicht abrufbar. Die Projektseite nannte im November 1.799.000 € und 4,5 Zimmer",
+   "fotos": [
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/Ansicht-Strasse.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/Bildschirmfoto-2026-01-23-um-09.45.29.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/Wohnung-DG.jpg"
+   ],
+   "fotoHinweis": "Visualisierungen des Projekts, nicht dieser Einheit"
+  },
+  {
+   "id": "emslander-vollmannstr-131",
+   "titel": "Neubau-Maisonette unterm Dach, 4,5 Zimmer",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 4.5,
+   "qm": 131,
+   "preis": 1599000,
+   "balkon": "ja",
+   "balkonText": "Terrasse",
+   "makler": "Emslander & Company",
+   "url": "https://www.emslander-co.de/objekte/neubau-45-zimmer-maisonette-dachgeschosswohnung-mit-terrasse-2-ebenen-3-schlafzimmer-2-baeder/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Neubau, Vollmannstraße 34, Baujahr 2027 oder 2028. Eckdaten aus der Übersicht, das Exposé war nicht abrufbar. Die Projektseite nannte im November 1.799.000 € und 5 Zimmer",
+   "fotos": [
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/Ansicht-Strasse.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/Bildschirmfoto-2026-01-23-um-09.45.29.jpg",
+    "https://www.emslander-co.de/wp-content/uploads/2026/04/Wohnung-DG.jpg"
+   ],
+   "fotoHinweis": "Visualisierungen des Projekts, nicht dieser Einheit"
   },
   {
    "id": "ev-13050f5d",
@@ -621,8 +766,8 @@
    "zimmer": 7,
    "qm": 275,
    "preis": 5950000,
-   "balkon": "offen",
-   "balkonText": "",
+   "balkon": "ja",
+   "balkonText": "Loggia (ca. 18 m²)",
    "makler": "Engel & Völkers",
    "url": "https://www.engelvoelkers.com/de/de/exposes/14ce1b9b-38c5-5f90-8e3d-f00da496a945",
    "status": "verfuegbar",
@@ -1818,6 +1963,50 @@
    ]
   },
   {
+   "id": "riedel-12724",
+   "titel": "Altbau auf zwei Etagen im Stadtpalais von 1905",
+   "viertel": "Altstadt-Lehel",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 145,
+   "preis": 3290000,
+   "balkon": "offen",
+   "balkonText": "",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/immobilien/living-in-style-bildschoene-altbauwohnung-zum-erstbezug-in-denkmalgeschuetzem-stadtpalais-von-1905_12724.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Erstbezug, sofort frei. Balkon im Exposé nicht erwähnt",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/living-in-style-bildschoene-altbauwohnung-zum-erstbezug-in-denkmalgeschuetzem-stadtpalais-von-1905_12724/bilder/weblication/wThumbnails/etw-3801-flur-3-68095e7c-db5257eb@1600w.jpg?1789744685",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/living-in-style-bildschoene-altbauwohnung-zum-erstbezug-in-denkmalgeschuetzem-stadtpalais-von-1905_12724/bilder/weblication/wThumbnails/etw-3801-wohnen-2-57666495-bbe03c3f-db5257eb@1600w.jpg?1796133429",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/living-in-style-bildschoene-altbauwohnung-zum-erstbezug-in-denkmalgeschuetzem-stadtpalais-von-1905_12724/bilder/weblication/wThumbnails/etw-3801-drohne-2-8c43ee63-db5257eb@1600w.jpg?1789744761"
+   ]
+  },
+  {
+   "id": "riedel-13296",
+   "titel": "Modernisierter Altbau an der Isar",
+   "viertel": "Altstadt-Lehel",
+   "kind": "miete",
+   "zimmer": 5,
+   "qm": 167,
+   "preis": 5190,
+   "balkon": "ja",
+   "balkonText": "Südbalkon",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/immobilien/hochwertig-modernisierte-altbauwohnung-mit-suedbalkon-direkt-an-der-isar_13296.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Kaltmiete, Nebenkosten 580 € zzgl. Heizkosten. Sofort frei, Mindestmietdauer 24 Monate",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/hochwertig-modernisierte-altbauwohnung-mit-suedbalkon-direkt-an-der-isar_13296/bilder/weblication/wThumbnails/vm-5171-wohnen-1-68b37525-db5257eb@1600w.jpg?1793886739",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/hochwertig-modernisierte-altbauwohnung-mit-suedbalkon-direkt-an-der-isar_13296/bilder/weblication/wThumbnails/vm-5171-terrasse-1-5d73b3f9-db5257eb@1600w.jpg?1793887232",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/hochwertig-modernisierte-altbauwohnung-mit-suedbalkon-direkt-an-der-isar_13296/bilder/weblication/wThumbnails/vm-5171-bad-ae168e51-db5257eb@1600w.jpg?1793887451"
+   ]
+  },
+  {
    "id": "riedel-13421",
    "titel": "Himmelwärts: Maisonette in Haidhausen",
    "viertel": "Haidhausen",
@@ -1837,6 +2026,28 @@
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/himmelwaerts-maisonette-mit-design-komfort_13421/bilder/weblication/wThumbnails/etw-3873-wohnen-2-7a4a415a-db5257eb@1600w.jpg?1794244265",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/himmelwaerts-maisonette-mit-design-komfort_13421/bilder/weblication/wThumbnails/etw-3873-essen-kochen-1-2019682a-db5257eb@1600w.jpg?1794244269",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/himmelwaerts-maisonette-mit-design-komfort_13421/bilder/weblication/wThumbnails/etw-3873-drohne-e404b3cb-db5257eb@1600w.jpg?1794244313"
+   ]
+  },
+  {
+   "id": "riedel-13505",
+   "titel": "Erstbezug nach Sanierung am Englischen Garten",
+   "viertel": "Schwabing",
+   "kind": "miete",
+   "zimmer": 4,
+   "qm": 180,
+   "preis": 5390,
+   "balkon": "ja",
+   "balkonText": "Drei Dachterrassen, zusammen ca. 127 m²",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/immobilien/erstbezug-nach-sanierung-4-zimmer-wohnung-mit-drei-dachterrassen-in-schwabing_13505.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Kaltmiete, Nebenkosten 800 €, Stellplatz 100 €. Sofort frei, befristet bis 31.12.2029",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/erstbezug-nach-sanierung-4-zimmer-wohnung-mit-drei-dachterrassen-in-schwabing_13505/bilder/weblication/wThumbnails/vm-5181-wohnen-essen-kochen-2-3b241456-db5257eb@1600w.jpg?1796053806",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/erstbezug-nach-sanierung-4-zimmer-wohnung-mit-drei-dachterrassen-in-schwabing_13505/bilder/weblication/wThumbnails/vm-5181-dachterrasse-1-b0e0bac0-db5257eb@1600w.jpg?1796054907",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/erstbezug-nach-sanierung-4-zimmer-wohnung-mit-drei-dachterrassen-in-schwabing_13505/bilder/weblication/wThumbnails/vm-5181-schlafen-2-69494359-db5257eb@1600w.jpg?1796054920"
    ]
   },
   {
@@ -1970,6 +2181,60 @@
     "https://www.neubaukompass.de/pictures/dims3/S3/resize/768x2400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/30422850/8e51d5f9-3675-4853-9bec-53b5663d34a0.jpg"
    ],
    "fotoHinweis": "Bilder des Neubauprojekts, nicht dieser Einheit"
+  },
+  {
+   "id": "schlager-immobilien-11694",
+   "titel": "Jugendstil-Altbau nahe dem Elisabethplatz",
+   "viertel": "Schwabing",
+   "kind": "kauf",
+   "zimmer": 6,
+   "qm": 235,
+   "preis": 3900000,
+   "balkon": "ja",
+   "balkonText": "Drei Balkone",
+   "makler": "Schlager Immobilien",
+   "url": "https://www.schlager-immobilien.de/detailansicht/1301-herrschaftliche-6-zimmer-altbauwohnung-in/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Vom Makler als Schwabing-Maxvorstadt bezeichnet. Denkmal, frei nach Vereinbarung",
+   "fotos": [
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1301/7ff52925-fb1a-405c-813c-bd1b8ca29fe8.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1301/07560ec2-1b36-46e5-a924-eefb4bf352a5.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1301/06ed16ed-57a2-4ab2-b720-a5b366ee78a7.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1301/29b19d03-c20e-4634-9a8a-24b695358b8c.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1301/678e25c4-3c17-410e-88ef-1009abd492a7.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1301/99c2381a-544e-402d-b60c-df12e3c5a0a3.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1301/f9e329d3-cffe-44fa-93ed-2834100d5587.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1301/04d607a1-a265-45dc-8122-0cb872cb48cc.jpg@1400x"
+   ]
+  },
+  {
+   "id": "schlager-immobilien-40003",
+   "titel": "Altbau im Neurenaissance-Palais, Hackenviertel",
+   "viertel": "Altstadt-Lehel",
+   "kind": "miete",
+   "zimmer": 5,
+   "qm": 233,
+   "preis": 5790,
+   "balkon": "ja",
+   "balkonText": "Balkon vor der Küche",
+   "makler": "Schlager Immobilien",
+   "url": "https://www.schlager-immobilien.de/detailansicht/1317-5-zimmer-altbauwohnung-in-repraesentativem/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T08:15:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Kaltmiete, Nebenkosten und Heizung 1.500 €. Frei ab 1.3.2027",
+   "fotos": [
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1317/_24939.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1317/_24941.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1317/_24943.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1317/_24945.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1317/_24947.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1317/_24949.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1317/_24951.jpg@1400x",
+    "https://image.onoffice.de/smart20/Objekte/SchlagerImmo/1317/_24953.jpg@1400x"
+   ]
   },
   {
    "id": "siemax-we3",
