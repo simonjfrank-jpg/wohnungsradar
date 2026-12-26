@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T18:34:28+00:00",
-  "vorherigerStand": "2026-12-26T17:57:59+01:00",
+  "stand": "2026-12-26T19:21:03+00:00",
+  "vorherigerStand": "2026-12-26T18:34:28+00:00",
   "basis": 125,
-  "neuImRadar": 18,
-  "liveBestaetigt": 92,
+  "neuImRadar": 19,
+  "liveBestaetigt": 93,
   "angebote": [
     {
       "id": "aigner-44455",
@@ -4038,6 +4038,32 @@
       "liveGeprueft": "2026-12-26T18:33:58+00:00",
       "strasse": "Orleansstraße",
       "uebernommen": true
+    },
+    {
+      "id": "peter-wild-m28v-e17",
+      "titel": "Metz28 E17: Neubau mit Terrasse, Loggia und Garten",
+      "viertel": "Haidhausen",
+      "kind": "kauf",
+      "zimmer": 4,
+      "qm": 130.96,
+      "preis": 1795000,
+      "balkon": "ja",
+      "balkonText": "Terrasse und Loggia, Sondernutzung am Garten",
+      "makler": "Peter Wild Immobilien",
+      "url": "https://peterwild.de/immobilie/1033-metz28-%c2%b7-eigener-garten-in/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-26T19:57:33+01:00",
+      "erstbestand": false,
+      "geplanteFertigstellung": "Sommer 2028",
+      "hinweis": "Neubau: Fertigstellung laut Exposé für Sommer 2028 geplant, 4 Zimmer fest geplant. Im Projektfinder nicht als reserviert markiert. Kaufverträge laut Makler ab Ende Januar 2027 vorgesehen; Stellplatz nicht im Kaufpreis.",
+      "fotos": [
+        "https://image.onoffice.de/smart20/Objekte/Wild/1033/355b3d92-5beb-4b47-9d88-e38604d8c6a6.jpg@1400x",
+        "https://image.onoffice.de/smart20/Objekte/Wild/1033/ec71b918-6447-4c97-8cad-26bdb265ec4e.jpg@1400x",
+        "https://image.onoffice.de/smart20/Objekte/Wild/1033/941673bf-4dd3-4929-886c-d1ea91e0c8ae.jpg@1400x"
+      ],
+      "fotoHinweis": "Visualisierungen und Grundriss des Maklers.",
+      "strasse": "Metzstraße",
+      "liveGeprueft": "2026-12-26T19:21:03+00:00"
     }
   ]
 }
