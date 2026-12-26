@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T17:57:59+01:00",
+ "stand": "2026-12-26T19:19:49+01:00",
  "angebote": [
   {
    "id": "aigner-44455",
@@ -467,11 +467,11 @@
    "balkon": "ja",
    "balkonText": "Dachterrasse",
    "makler": "Domino Bau",
-   "url": "https://www.neubaukompass.de/neubau/fr09-frithjofstrasse-9-muenchen/148718.html",
+   "url": "https://www.domino-bau.de/neubauprojekte-muenchen/4-zimmer-wohnung-bogenhausen-frithjofstrasse-provisionsfrei/",
    "status": "verfuegbar",
    "gefunden": "2026-12-25T21:40:00+01:00",
    "erstbestand": true,
-   "hinweis": "Neubau, Frithjofstraße 9, Haus mit drei Wohnungen",
+   "hinweis": "Neubau, Frithjofstraße 9, Haus mit drei Wohnungen. Laut Bauträger noch verfügbar (Stand 26.12.), Fertigstellung Herbst 2026",
    "fotos": [
     "https://www.neubaukompass.de/pictures/dims3/S3/resize/768x2400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/56753250/586e6e39-78cd-4e84-998c-d952479b7eb2.jpg",
     "https://www.neubaukompass.de/pictures/dims3/S3/resize/768x2400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/56753250/fb92b64d-a5e0-4130-a08f-f98f462ee04d.jpg",
@@ -492,11 +492,11 @@
    "balkon": "offen",
    "balkonText": "Gartenanteil",
    "makler": "Domino Bau",
-   "url": "https://www.neubaukompass.de/neubau/fr09-frithjofstrasse-9-muenchen/148718.html",
+   "url": "https://www.domino-bau.de/neubauprojekte-muenchen/4-zimmer-wohnung-bogenhausen-frithjofstrasse-provisionsfrei/",
    "status": "verfuegbar",
    "gefunden": "2026-12-25T21:40:00+01:00",
    "erstbestand": true,
-   "hinweis": "Neubau, Frithjofstraße 9. Der Bauträger meldete im Sommer verkaufte Erdgeschosswohnungen in Bogenhausen, Verfügbarkeit bitte erfragen",
+   "hinweis": "Neubau, Frithjofstraße 9, Erdgeschoss. Laut Bauträger noch verfügbar (Stand 26.12.), Fertigstellung Herbst 2026",
    "fotos": [
     "https://www.neubaukompass.de/pictures/dims3/S3/resize/768x2400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/56753250/586e6e39-78cd-4e84-998c-d952479b7eb2.jpg",
     "https://www.neubaukompass.de/pictures/dims3/S3/resize/768x2400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/56753250/fb92b64d-a5e0-4130-a08f-f98f462ee04d.jpg",
@@ -505,6 +505,31 @@
     "https://www.neubaukompass.de/pictures/dims3/S3/resize/768x2400%3E/http://s3-eu-west-1.amazonaws.com/pda-pro-pictures-projectpictures-8hecgpgpb9fo/56753250/c473e399-61ab-44fc-899e-83fcc7ea318b.jpg"
    ],
    "fotoHinweis": "Bilder des Neubauprojekts, nicht dieser Einheit"
+  },
+  {
+   "id": "domino-mb47-1",
+   "titel": "MB47: 5-Zimmer-Erdgeschosswohnung in Denning",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 5,
+   "qm": 168,
+   "preis": 2380000,
+   "balkon": "offen",
+   "balkonText": "Projekt mit Terrassen, Balkonen und Gärten",
+   "makler": "Domino Bau",
+   "url": "https://www.domino-bau.de/neubauprojekte-muenchen/2-5-zimmer-wohnung-marienburger-strasse-bogenhausen-denning-provisionsfrei/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Neubau, Marienburger Straße 47, Fertigstellung Frühjahr 2028. Vom Bauträger als 5+1 Zimmer angegeben, provisionsfrei",
+   "fotos": [
+    "https://www.domino-bau.de/wp-content/uploads/2026/05/MB47-Haus1-Strasse_3x.jpg",
+    "https://www.domino-bau.de/wp-content/uploads/2026/05/MB47-Luftaufnahme_3x.jpg",
+    "https://www.domino-bau.de/wp-content/uploads/2026/05/MB47-Haus1-Garten_3x-e1794214045615.jpg",
+    "https://www.domino-bau.de/wp-content/uploads/2026/05/MB47-Haus2-Garten_3x.jpg",
+    "https://www.domino-bau.de/wp-content/uploads/2026/05/MB47-Wohnen-EG_3x.jpg"
+   ],
+   "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen"
   },
   {
    "id": "dr-grosdidier-immobilien-6156110",
@@ -1624,6 +1649,200 @@
    "fotoHinweis": "Bilder des Projekts Max Höfe, nicht dieser Einheit"
   },
   {
+   "id": "legat-living-13-04",
+   "titel": "Johannisplatz: 4 Zimmer mit Dachterrasse",
+   "viertel": "Haidhausen",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 131.43,
+   "preis": 4295000,
+   "balkon": "ja",
+   "balkonText": "Dachterrasse und Balkon",
+   "makler": "Legat Living",
+   "url": "https://www.legat-living.de/de/immobilien-details/items/13-04.html",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Johannisplatz, laut Anbieter in der Fertigstellung. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.1344,
+   "lng": 11.5997,
+   "fotos": [
+    "https://www.legat-living.de/assets/images/d/JOHANNISPLATZ_PROJEKT_DETAIL_HEADER-sabbxdpfv3arzjm.jpg",
+    "https://www.legat-living.de/assets/images/m/Johannisplatz_Content_Architektur_01-1mep0s6cwfde9qv.png",
+    "https://www.legat-living.de/assets/images/2/Johannisplatz_Content_Architektur_02-f5yqkxbm4arj3am.png",
+    "https://www.legat-living.de/assets/images/d/Johannisplatz_Content_Architektur_03-h5fg8vy9e8zjbzv.jpg",
+    "https://www.legat-living.de/assets/images/t/johannisplatz_penthouse_wohnen1-w07szttxc8yzan5.jpg",
+    "https://www.legat-living.de/assets/images/t/johannisplatz_penthouse_wohnen2-z66bbs32w4e271m.jpg",
+    "https://www.legat-living.de/assets/images/4/Baufortschritt_Johannisplatz12-2hpd55zq42dwawd.jpg",
+    "https://www.legat-living.de/assets/images/w/Baufortschritt_Johannisplatz11-3m9sjg2s570wkvy.jpg"
+   ],
+   "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen"
+  },
+  {
+   "id": "legat-living-13-05",
+   "titel": "Johannisplatz: 4 Zimmer mit Loggia und Balkon",
+   "viertel": "Haidhausen",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 124.76,
+   "preis": 3995000,
+   "balkon": "ja",
+   "balkonText": "Loggia und Balkon",
+   "makler": "Legat Living",
+   "url": "https://www.legat-living.de/de/immobilien-details/items/13-05.html",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Johannisplatz, laut Anbieter in der Fertigstellung. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.1344,
+   "lng": 11.5997,
+   "fotos": [
+    "https://www.legat-living.de/assets/images/d/JOHANNISPLATZ_PROJEKT_DETAIL_HEADER-sabbxdpfv3arzjm.jpg",
+    "https://www.legat-living.de/assets/images/m/Johannisplatz_Content_Architektur_01-1mep0s6cwfde9qv.png",
+    "https://www.legat-living.de/assets/images/2/Johannisplatz_Content_Architektur_02-f5yqkxbm4arj3am.png",
+    "https://www.legat-living.de/assets/images/d/Johannisplatz_Content_Architektur_03-h5fg8vy9e8zjbzv.jpg",
+    "https://www.legat-living.de/assets/images/t/johannisplatz_penthouse_wohnen1-w07szttxc8yzan5.jpg",
+    "https://www.legat-living.de/assets/images/t/johannisplatz_penthouse_wohnen2-z66bbs32w4e271m.jpg",
+    "https://www.legat-living.de/assets/images/4/Baufortschritt_Johannisplatz12-2hpd55zq42dwawd.jpg",
+    "https://www.legat-living.de/assets/images/w/Baufortschritt_Johannisplatz11-3m9sjg2s570wkvy.jpg"
+   ],
+   "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen"
+  },
+  {
+   "id": "legat-living-13-07",
+   "titel": "Johannisplatz: 5 Zimmer mit Dachterrasse",
+   "viertel": "Haidhausen",
+   "kind": "kauf",
+   "zimmer": 5,
+   "qm": 172.97,
+   "preis": 6195000,
+   "balkon": "ja",
+   "balkonText": "Dachterrasse",
+   "makler": "Legat Living",
+   "url": "https://www.legat-living.de/de/immobilien-details/items/13-07.html",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Johannisplatz, laut Anbieter in der Fertigstellung. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "lat": 48.1344,
+   "lng": 11.5997,
+   "fotos": [
+    "https://www.legat-living.de/assets/images/d/JOHANNISPLATZ_PROJEKT_DETAIL_HEADER-sabbxdpfv3arzjm.jpg",
+    "https://www.legat-living.de/assets/images/m/Johannisplatz_Content_Architektur_01-1mep0s6cwfde9qv.png",
+    "https://www.legat-living.de/assets/images/2/Johannisplatz_Content_Architektur_02-f5yqkxbm4arj3am.png",
+    "https://www.legat-living.de/assets/images/d/Johannisplatz_Content_Architektur_03-h5fg8vy9e8zjbzv.jpg",
+    "https://www.legat-living.de/assets/images/t/johannisplatz_penthouse_wohnen1-w07szttxc8yzan5.jpg",
+    "https://www.legat-living.de/assets/images/t/johannisplatz_penthouse_wohnen2-z66bbs32w4e271m.jpg",
+    "https://www.legat-living.de/assets/images/4/Baufortschritt_Johannisplatz12-2hpd55zq42dwawd.jpg",
+    "https://www.legat-living.de/assets/images/w/Baufortschritt_Johannisplatz11-3m9sjg2s570wkvy.jpg"
+   ],
+   "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen"
+  },
+  {
+   "id": "legat-living-4-06",
+   "titel": "Haus Königswiese: 5 Zimmer im 1. Obergeschoss",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 5,
+   "qm": 168.67,
+   "preis": 4795000,
+   "balkon": "ja",
+   "balkonText": "Zwei Balkone",
+   "makler": "Legat Living",
+   "url": "https://www.legat-living.de/de/immobilien-details/items/4-06.html",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Alt-Bogenhausen. Neubau Haus Königswiese, 2026 fertiggestellt. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "fotos": [
+    "https://www.legat-living.de/assets/images/6/Koenigswiese_Header_07-atq3jprxxtt1kqk.jpg",
+    "https://www.legat-living.de/assets/images/z/Koenigswiese_Header_Detail01-1m6bpct9xwzh36r.jpg",
+    "https://www.legat-living.de/assets/images/8/Koenigswiese_Header_04-3jnd1r6zwjbtm78.jpg",
+    "https://www.legat-living.de/assets/images/j/Koenigswiese_Header_02-fbgph0g9jaj6gvh.jpg",
+    "https://www.legat-living.de/assets/images/1/luftbild_koenigswiese_neu-ng6zpyk75gqys6h.jpg",
+    "https://www.legat-living.de/assets/images/1/Baufortschritt_Koenigswiese16-9mjffaj1bh398e5.jpg"
+   ],
+   "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen"
+  },
+  {
+   "id": "legat-living-4-09",
+   "titel": "Haus Königswiese: 5 Zimmer mit zwei Balkonen",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 5,
+   "qm": 153.66,
+   "preis": 4695000,
+   "balkon": "ja",
+   "balkonText": "Zwei Balkone",
+   "makler": "Legat Living",
+   "url": "https://www.legat-living.de/de/immobilien-details/items/4-09.html",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Alt-Bogenhausen. Neubau Haus Königswiese, 2026 fertiggestellt. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "fotos": [
+    "https://www.legat-living.de/assets/images/6/Koenigswiese_Header_07-atq3jprxxtt1kqk.jpg",
+    "https://www.legat-living.de/assets/images/z/Koenigswiese_Header_Detail01-1m6bpct9xwzh36r.jpg",
+    "https://www.legat-living.de/assets/images/8/Koenigswiese_Header_04-3jnd1r6zwjbtm78.jpg",
+    "https://www.legat-living.de/assets/images/j/Koenigswiese_Header_02-fbgph0g9jaj6gvh.jpg",
+    "https://www.legat-living.de/assets/images/1/luftbild_koenigswiese_neu-ng6zpyk75gqys6h.jpg",
+    "https://www.legat-living.de/assets/images/1/Baufortschritt_Koenigswiese16-9mjffaj1bh398e5.jpg"
+   ],
+   "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen"
+  },
+  {
+   "id": "legat-living-4-10",
+   "titel": "Haus Königswiese: 5 Zimmer im 2. Obergeschoss",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 5,
+   "qm": 169.03,
+   "preis": 5295000,
+   "balkon": "ja",
+   "balkonText": "Zwei Balkone",
+   "makler": "Legat Living",
+   "url": "https://www.legat-living.de/de/immobilien-details/items/4-10.html",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Alt-Bogenhausen. Neubau Haus Königswiese, 2026 fertiggestellt. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "fotos": [
+    "https://www.legat-living.de/assets/images/6/Koenigswiese_Header_07-atq3jprxxtt1kqk.jpg",
+    "https://www.legat-living.de/assets/images/z/Koenigswiese_Header_Detail01-1m6bpct9xwzh36r.jpg",
+    "https://www.legat-living.de/assets/images/8/Koenigswiese_Header_04-3jnd1r6zwjbtm78.jpg",
+    "https://www.legat-living.de/assets/images/j/Koenigswiese_Header_02-fbgph0g9jaj6gvh.jpg",
+    "https://www.legat-living.de/assets/images/1/luftbild_koenigswiese_neu-ng6zpyk75gqys6h.jpg",
+    "https://www.legat-living.de/assets/images/1/Baufortschritt_Koenigswiese16-9mjffaj1bh398e5.jpg"
+   ],
+   "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen"
+  },
+  {
+   "id": "legat-living-4-14",
+   "titel": "Haus Königswiese: 4 Zimmer in den oberen Etagen",
+   "viertel": "Bogenhausen",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 162.96,
+   "preis": 5395000,
+   "balkon": "ja",
+   "balkonText": "Drei Außenbereiche",
+   "makler": "Legat Living",
+   "url": "https://www.legat-living.de/de/immobilien-details/items/4-14.html",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Alt-Bogenhausen. Neubau Haus Königswiese, 2026 fertiggestellt. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+   "fotos": [
+    "https://www.legat-living.de/assets/images/6/Koenigswiese_Header_07-atq3jprxxtt1kqk.jpg",
+    "https://www.legat-living.de/assets/images/z/Koenigswiese_Header_Detail01-1m6bpct9xwzh36r.jpg",
+    "https://www.legat-living.de/assets/images/8/Koenigswiese_Header_04-3jnd1r6zwjbtm78.jpg",
+    "https://www.legat-living.de/assets/images/j/Koenigswiese_Header_02-fbgph0g9jaj6gvh.jpg",
+    "https://www.legat-living.de/assets/images/1/luftbild_koenigswiese_neu-ng6zpyk75gqys6h.jpg",
+    "https://www.legat-living.de/assets/images/1/Baufortschritt_Koenigswiese16-9mjffaj1bh398e5.jpg"
+   ],
+   "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen"
+  },
+  {
    "id": "lehmannhueber-26678",
    "titel": "5 Zimmer in Haidhausen",
    "viertel": "Haidhausen",
@@ -1813,6 +2032,24 @@
    ]
   },
   {
+   "id": "mrlodge-70461",
+   "titel": "Maisonette am Gärtnerplatz",
+   "viertel": "Ludwigsvorstadt-Isarvorstadt",
+   "kind": "kauf",
+   "zimmer": 4.5,
+   "qm": 121.56,
+   "preis": 1280000,
+   "balkon": "offen",
+   "balkonText": "",
+   "makler": "Mr. Lodge",
+   "url": "https://www.mrlodge.de/immobilienverkauf/expose/70461",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Eckdaten aus der Übersicht, das Exposé war nicht abrufbar. Balkon dort nicht erwähnt",
+   "fotos": []
+  },
+  {
    "id": "muenchnerig-h859k6",
    "titel": "Dachterrassenwohnung im Norden Schwabings",
    "viertel": "Schwabing",
@@ -1997,6 +2234,29 @@
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/zentral-in-der-ludwigsvorstadt-ruhige-altbau-maisonette-mit-loggia-und-tiefgaragenstellplatz_11677/bilder/weblication/wThumbnails/etw-3887-wohnen-essen-kochen-e60efdef-db5257eb@1600w.jpg?1797865021",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/zentral-in-der-ludwigsvorstadt-ruhige-altbau-maisonette-mit-loggia-und-tiefgaragenstellplatz_11677/bilder/weblication/wThumbnails/etw-3887-wohnen-detail-2-hoch-3c6b5127-db5257eb@1600w.jpg?1797865005"
    ]
+  },
+  {
+   "id": "riedel-12018",
+   "titel": "4-Zimmer-Altbau mit Wohnküche und zwei Balkonen",
+   "viertel": "Haidhausen",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 132,
+   "preis": 1150000,
+   "balkon": "ja",
+   "balkonText": "Zwei Balkone",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/immobilien/bezugsbereite-lichterfuellte-4-zimmer-altbauwohnung-mit-wohnkueche-und-balkonen_12018.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Sofort verfügbar. Nahe Prinzregentenplatz, Südseite zur Einsteinstraße",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/bezugsbereite-lichterfuellte-4-zimmer-altbauwohnung-mit-wohnkueche-und-balkonen_12018/bilder/weblication/wThumbnails/etw-3724-essen-2b345d8f-db5257eb@1600w.jpg?1777368096",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/bezugsbereite-lichterfuellte-4-zimmer-altbauwohnung-mit-wohnkueche-und-balkonen_12018/bilder/weblication/wThumbnails/etw-3724-essen-detail-hoch-da73656f-db5257eb@1600w.jpg?1777368138",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/bezugsbereite-lichterfuellte-4-zimmer-altbauwohnung-mit-wohnkueche-und-balkonen_12018/bilder/weblication/wThumbnails/etw-3724-arbeiten-ki-edit-neu-936bca73-db5257eb@1600w.jpg?1777368082"
+   ],
+   "fotoHinweis": "Mindestens ein Bild ist laut Dateiname mit KI bearbeitet"
   },
   {
    "id": "riedel-12073",
@@ -2494,11 +2754,11 @@
    "balkon": "ja",
    "balkonText": "Weitläufiger Balkon",
    "makler": "von Poll",
-   "url": "https://www.von-poll.com/de/wohnung-kaufen/muenchen",
+   "url": "https://www.von-poll.com/de/expose/muenchen/einzigartiger-bergblick-4-zimmer-wohnung-mit-weitlaufigem-balkon-54001580257",
    "status": "verfuegbar",
    "gefunden": "2026-12-25",
    "erstbestand": true,
-   "hinweis": "Link führt zur Übersicht, ein Direktlink war nicht auslesbar",
+   "hinweis": "Eckdaten aus der Übersicht, das Exposé war nicht abrufbar",
    "fotos": []
   },
   {
@@ -2798,6 +3058,26 @@
    "hinweis": "Warmmiete 3.950 €. Möbliert, erst ab 20.7.2027 frei, 3 bis 12 Monate",
    "fotos": [
     "https://wunderflats.com/api/file/download/6ac11105d4054ea97988c3b0"
+   ]
+  },
+  {
+   "id": "wunderflats-h53jn5",
+   "titel": "Möblierter 4-Zimmer-Altbau mit Südwestbalkon",
+   "viertel": "Haidhausen",
+   "kind": "miete",
+   "zimmer": 4,
+   "qm": 102,
+   "preis": null,
+   "balkon": "ja",
+   "balkonText": "Südwestbalkon zum Innenhof",
+   "makler": "Wunderflats",
+   "url": "https://www.immobilo.de/immobilien/stilvolle-4-zimmer-altbauwohnung-mit-balkon-in-muenchen-haidhausen-H53JN5",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T19:18:57+01:00",
+   "erstbestand": true,
+   "hinweis": "Warmmiete 3.300 €. Möbliert, frei seit 5.12.2026, befristet bis 31.12.2027 mit Option auf ein weiteres Jahr",
+   "fotos": [
+    "https://cmcdn.de/img-service/g2jhzBAvHU4HjJ05Xvq0cPFzKYnqPVKeisULCA_WXAC78eo5OLZAfo4Izdd7oxZULb7kcqvU983JILtfGUM436Y2m8bhQX_TfrAfQHtDhJ14;safescale=800x600,crop=800x600"
    ]
   }
  ]

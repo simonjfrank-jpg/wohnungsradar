@@ -1,6 +1,15 @@
 {
  "laeufe": [
   {
+   "id": "2026-12-26-1919",
+   "ende": "2026-12-26T19:19:49+01:00",
+   "nachtrag": false,
+   "quote": "In diesem Lauf 29 von 408 wichtigen Maklern geprüft, davon 6 nicht lesbar oder nicht erreichbar. Dazu 4 weitere Quellen. In den letzten 7 Tagen 91, insgesamt schon 91 von 408.",
+   "quellen": 33,
+   "stufe1": 29,
+   "gesamt1": 408
+  },
+  {
    "id": "2026-12-26-0816",
    "ende": "2026-12-26T08:16:11+01:00",
    "nachtrag": false,
