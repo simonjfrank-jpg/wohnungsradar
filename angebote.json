@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-26T08:16:11+01:00",
+ "stand": "2026-12-26T17:57:59+01:00",
  "angebote": [
   {
    "id": "aigner-44455",
@@ -1319,6 +1319,33 @@
    ]
   },
   {
+   "id": "kln-immobilien-4181",
+   "titel": "Dachgeschossatelier in der Konradstraße",
+   "viertel": "Schwabing",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 183,
+   "preis": 2980000,
+   "balkon": "ja",
+   "balkonText": "Überdachte Dachterrasse",
+   "makler": "KLN Immobilien",
+   "url": "https://kln-immobilien.de/properties/alt-schwabing-in-bestlage-grosszuegiges-4-zimmer-dachgeschossatelier-im-denkmalgeschuetzten-altbau/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T17:58:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Denkmal, sofort frei",
+   "fotos": [
+    "https://kln-immobilien.de/wp-content/uploads/2026/10/kln-immobilien-4181-konradstr-dg-_neu-24.jpg",
+    "https://kln-immobilien.de/wp-content/uploads/2026/10/kln-immobilien-4181-konradstr-dg-_neu-22.jpg",
+    "https://kln-immobilien.de/wp-content/uploads/2026/10/kln-immobilien-4181-konradstr-dg-_neu-02.jpg",
+    "https://kln-immobilien.de/wp-content/uploads/2026/10/kln-immobilien-4181-konradstr-dg-_neu-03.jpg",
+    "https://kln-immobilien.de/wp-content/uploads/2026/10/kln-immobilien-4181-konradstr-dg-_neu-04.jpg",
+    "https://kln-immobilien.de/wp-content/uploads/2026/10/kln-immobilien-4181-konradstr-dg-_neu-05.jpg",
+    "https://kln-immobilien.de/wp-content/uploads/2026/10/kln-immobilien-4181-konradstr-dg-_neu-06.jpg",
+    "https://kln-immobilien.de/wp-content/uploads/2026/10/kln-immobilien-4181-konradstr-dg-_neu-07.jpg"
+   ]
+  },
+  {
    "id": "kpc-69126",
    "titel": "Dachgeschoss im Glockenbachviertel",
    "viertel": "Ludwigsvorstadt-Isarvorstadt",
@@ -1950,6 +1977,50 @@
    ]
   },
   {
+   "id": "riedel-11677",
+   "titel": "Ruhige Altbau-Maisonette in der Ludwigsvorstadt",
+   "viertel": "Ludwigsvorstadt-Isarvorstadt",
+   "kind": "kauf",
+   "zimmer": 4.5,
+   "qm": 139,
+   "preis": 1590000,
+   "balkon": "ja",
+   "balkonText": "Loggia",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/immobilien/zentral-in-der-ludwigsvorstadt-ruhige-altbau-maisonette-mit-loggia-und-tiefgaragenstellplatz_11677.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T17:58:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Preis inklusive Stellplatz (40.000 €). Sofort frei",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/zentral-in-der-ludwigsvorstadt-ruhige-altbau-maisonette-mit-loggia-und-tiefgaragenstellplatz_11677/bilder/weblication/wThumbnails/etw-3887-wohnen-a8f6896c-db5257eb@1600w.jpg?1797863468",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/zentral-in-der-ludwigsvorstadt-ruhige-altbau-maisonette-mit-loggia-und-tiefgaragenstellplatz_11677/bilder/weblication/wThumbnails/etw-3887-wohnen-essen-kochen-e60efdef-db5257eb@1600w.jpg?1797865021",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/zentral-in-der-ludwigsvorstadt-ruhige-altbau-maisonette-mit-loggia-und-tiefgaragenstellplatz_11677/bilder/weblication/wThumbnails/etw-3887-wohnen-detail-2-hoch-3c6b5127-db5257eb@1600w.jpg?1797865005"
+   ]
+  },
+  {
+   "id": "riedel-12073",
+   "titel": "Altbau im Jugendstilhaus von 1899",
+   "viertel": "Schwabing",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 154,
+   "preis": 3070000,
+   "balkon": "ja",
+   "balkonText": "Balkon zum Hof",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/objekte/prachtvolle-4-bis-5-zimmer-altbauwohnung-in-jugendstil-anwesen-von-1899_12073.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T17:58:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Frei nach Vereinbarung",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/prachtvolle-4-bis-5-zimmer-altbauwohnung-in-jugendstil-anwesen-von-1899_12073/bilder/weblication/wThumbnails/etw-3689-wohnen-1-ca874145-db5257eb@1600w.jpg?1776855084",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/prachtvolle-4-bis-5-zimmer-altbauwohnung-in-jugendstil-anwesen-von-1899_12073/bilder/weblication/wThumbnails/etw-3689-wohnen-2-4c04b3a5-db5257eb@1600w.jpg?1776859868",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/prachtvolle-4-bis-5-zimmer-altbauwohnung-in-jugendstil-anwesen-von-1899_12073/bilder/weblication/wThumbnails/stadtteil-drohne-34220489-db5257eb@1600w.jpg?1778844796"
+   ]
+  },
+  {
    "id": "riedel-12102",
    "titel": "Jugendstil-Wohnung im Herzogpark mit Stuck",
    "viertel": "Bogenhausen",
@@ -1993,6 +2064,49 @@
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/living-in-style-bildschoene-altbauwohnung-zum-erstbezug-in-denkmalgeschuetzem-stadtpalais-von-1905_12724/bilder/weblication/wThumbnails/etw-3801-flur-3-68095e7c-db5257eb@1600w.jpg?1789744685",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/living-in-style-bildschoene-altbauwohnung-zum-erstbezug-in-denkmalgeschuetzem-stadtpalais-von-1905_12724/bilder/weblication/wThumbnails/etw-3801-wohnen-2-57666495-bbe03c3f-db5257eb@1600w.jpg?1796133429",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/living-in-style-bildschoene-altbauwohnung-zum-erstbezug-in-denkmalgeschuetzem-stadtpalais-von-1905_12724/bilder/weblication/wThumbnails/etw-3801-drohne-2-8c43ee63-db5257eb@1600w.jpg?1789744761"
+   ]
+  },
+  {
+   "id": "riedel-12783",
+   "titel": "Penthouse über mehrere Ebenen nahe Königsplatz",
+   "viertel": "Maxvorstadt",
+   "kind": "kauf",
+   "zimmer": 6,
+   "qm": 255,
+   "preis": 4460000,
+   "balkon": "ja",
+   "balkonText": "Balkonterrasse und zwei Balkone",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/objekte/elegantes-6-zimmer-penthouse-mit-haus-im-haus-charakter-in-der-lebendigen-maxvorstadt_12783.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T17:58:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Sofort frei",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/elegantes-6-zimmer-penthouse-mit-haus-im-haus-charakter-in-der-lebendigen-maxvorstadt_12783/bilder/weblication/wThumbnails/etw-3836-essen-5-638424c1-db5257eb@1600w.jpg?1791358392",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/elegantes-6-zimmer-penthouse-mit-haus-im-haus-charakter-in-der-lebendigen-maxvorstadt_12783/bilder/weblication/wThumbnails/etw-3836-wohnen-2-50e6e74b-db5257eb@1600w.jpg?1791300625"
+   ]
+  },
+  {
+   "id": "riedel-12789",
+   "titel": "Dachterrassenwohnung nahe der Isar",
+   "viertel": "Ludwigsvorstadt-Isarvorstadt",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 144,
+   "preis": 2200000,
+   "balkon": "ja",
+   "balkonText": "Dachterrasse nach Osten",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/immobilien/helligkeit.-gemuetlichkeit.-design-highlight.-dachterrassenwohnung-nahe-der-isar_12789.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T17:58:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Glockenbachviertel. Frei nach Vereinbarung",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/helligkeit.-gemuetlichkeit.-design-highlight.-dachterrassenwohnung-nahe-der-isar_12789/bilder/weblication/wThumbnails/etw-3829-wohnen-5-dc46c547-db5257eb@1600w.jpg?1787902106",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/helligkeit.-gemuetlichkeit.-design-highlight.-dachterrassenwohnung-nahe-der-isar_12789/bilder/weblication/wThumbnails/etw-3829-wohnen-1-a39c60b5-db5257eb@1600w.jpg?1787832809",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/helligkeit.-gemuetlichkeit.-design-highlight.-dachterrassenwohnung-nahe-der-isar_12789/bilder/weblication/wThumbnails/etw-3829-drohne-8e5e7ec7-db5257eb@1600w.jpg?1787832838"
    ]
   },
   {
@@ -2059,6 +2173,27 @@
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/erstbezug-nach-sanierung-4-zimmer-wohnung-mit-drei-dachterrassen-in-schwabing_13505/bilder/weblication/wThumbnails/vm-5181-wohnen-essen-kochen-2-3b241456-db5257eb@1600w.jpg?1796053806",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/erstbezug-nach-sanierung-4-zimmer-wohnung-mit-drei-dachterrassen-in-schwabing_13505/bilder/weblication/wThumbnails/vm-5181-dachterrasse-1-b0e0bac0-db5257eb@1600w.jpg?1796054907",
     "https://www.riedel-immobilien.de/wAssets/img/immobilien/erstbezug-nach-sanierung-4-zimmer-wohnung-mit-drei-dachterrassen-in-schwabing_13505/bilder/weblication/wThumbnails/vm-5181-schlafen-2-69494359-db5257eb@1600w.jpg?1796054920"
+   ]
+  },
+  {
+   "id": "riedel-5305",
+   "titel": "Familienwohnung im Altbau nahe Elisabethmarkt",
+   "viertel": "Schwabing",
+   "kind": "kauf",
+   "zimmer": 4.5,
+   "qm": 151,
+   "preis": 2340000,
+   "balkon": "ja",
+   "balkonText": "Überdachter Westbalkon",
+   "makler": "Riedel",
+   "url": "https://www.riedel-immobilien.de/immobilien/raum-fuer-die-ganze-familie-4-5-zimmer-altbauwohnung-mit-westbalkon-nahe-dem-elisabethmarkt_5305.php",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-26T17:58:00+01:00",
+   "erstbestand": true,
+   "hinweis": "Sofort frei",
+   "fotos": [
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/raum-fuer-die-ganze-familie-4-5-zimmer-altbauwohnung-mit-westbalkon-nahe-dem-elisabethmarkt_5305/bilder/weblication/wThumbnails/etw-3851-wohnen-2-2afa2b99-db5257eb@1600w.jpg?1795006989",
+    "https://www.riedel-immobilien.de/wAssets/img/immobilien/raum-fuer-die-ganze-familie-4-5-zimmer-altbauwohnung-mit-westbalkon-nahe-dem-elisabethmarkt_5305/bilder/weblication/wThumbnails/etw-3851-wohnen-3-075db5ae-db5257eb@1600w.jpg?1795094165"
    ]
   },
   {
