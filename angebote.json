@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-26T20:21:48+00:00",
-  "vorherigerStand": "2026-12-26T19:21:03+00:00",
+  "stand": "2026-12-26T23:22:10+00:00",
+  "vorherigerStand": "2026-12-26T20:21:48+00:00",
   "basis": 125,
   "neuImRadar": 20,
-  "liveBestaetigt": 94,
+  "liveBestaetigt": 95,
   "angebote": [
     {
       "id": "aigner-44455",
@@ -1477,15 +1477,16 @@
       "balkon": "ja",
       "balkonText": "Dachterrasse",
       "makler": "HomeCompany München",
-      "url": "https://www.immobilien.de/expose/9640099",
+      "url": "https://www.homecompany.de/immobilie/design-trifft-gemuetlichkeit-wohnen-in-der-maxvorstadt/",
       "status": "verfuegbar",
       "gefunden": "2026-12-25T22:20:00+01:00",
       "erstbestand": true,
-      "hinweis": "Warmmiete 4.950 €. Möbliert, sofort frei",
-      "fotos": [],
+      "hinweis": "Möbliert und laut Anbieter verfügbar. Pauschalmiete 4.950 € inkl. Nebenkosten, keine separate Kaltmiete ausgewiesen; Mindestmietdauer 182 Tage.",
+      "fotos": [
+        "https://immo.screenwork.de/images/89259/486278/cache/05/72/59/43/1600-1200-100-19-0"
+      ],
       "importiert": true,
-      "liveGeprueft": null,
-      "pruefstatus": "altbestand",
+      "liveGeprueft": "2026-12-26T23:21:14+00:00",
       "uebernommen": true
     },
     {
