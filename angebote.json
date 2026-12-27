@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-27T03:21:39+00:00",
-  "vorherigerStand": "2026-12-27T02:21:18+00:00",
+  "stand": "2026-12-27T07:36:13+00:00",
+  "vorherigerStand": "2026-12-27T03:21:39+00:00",
   "basis": 125,
   "neuImRadar": 21,
   "liveBestaetigt": 98,
@@ -2303,24 +2303,27 @@
       "titel": "Dachterrassenwohnung im Norden Schwabings",
       "viertel": "Schwabing",
       "kind": "kauf",
-      "zimmer": 4,
+      "zimmer": 3,
       "qm": 122.9,
-      "preis": 1166650,
+      "preis": 1166600,
       "balkon": "ja",
       "balkonText": "Umlaufende Dachterrasse",
       "makler": "Münchner IG",
-      "url": "https://www.immobilo.de/immobilien/muenchner-ig-ueber-den-daechern-schwabings-wohnen-mit-stil-weitblick-dachterrasse-H859K6",
+      "url": "https://www.muenchner-ig.com/immobilien/muenchner-ig-wohntraum-ueber-den-daechern-schwabings-3-4-zimmer-dachterrasse/",
       "status": "verfuegbar",
       "gefunden": "2026-12-25T21:40:00+01:00",
       "erstbestand": true,
-      "hinweis": "PLZ 80807, liegt nördlich des Kerns von Schwabing. An anderer Stelle als 3 bis 4 Zimmer beworben",
+      "hinweis": "Laut Original-Exposé derzeit drei Zimmer. Ein viertes Zimmer wäre nur durch eine zusätzliche Trennwand und Tür möglich. Ausgebautes Dachgeschoss, kein Dachrohling.",
       "fotos": [
-        "https://www.immobilo.de/img-service/gX6NTKs_7vQoFMqrc_sNFhu_eNY705CHR5t8-qhupWyND0TzxG8ow5s9Q5GcIuL8h2ZZj0UKkzK08a1dIFmQ6R7tF0zHEA2FgyMLSoAZtm3B3ydNx4BTjikl4TaO88CHLWsdDsa1zX7DN3katri1vg8A9Az1pIqMV3yULpZv2NVtA4ShIHiP4TcJBJBf8GGey;scale=1300x680"
+        "https://www.muenchner-ig.com/wp-content/uploads/5b48d7b4db98cc70aee8ffebd93f720d-1024x683.webp"
       ],
       "importiert": true,
-      "liveGeprueft": null,
-      "pruefstatus": "altbestand",
-      "uebernommen": true
+      "liveGeprueft": "2026-12-27T07:35:55+00:00",
+      "pruefstatus": "kriterien-offen",
+      "uebernommen": true,
+      "weitereUrls": [
+        "https://www.immobilo.de/immobilien/muenchner-ig-ueber-den-daechern-schwabings-wohnen-mit-stil-weitblick-dachterrasse-H859K6"
+      ]
     },
     {
       "id": "nestoria-univiertel-257",
