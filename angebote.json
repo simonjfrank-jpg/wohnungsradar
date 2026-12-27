@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T02:21:18+00:00",
-  "vorherigerStand": "2026-12-27T01:21:18+00:00",
+  "stand": "2026-12-27T03:21:39+00:00",
+  "vorherigerStand": "2026-12-27T02:21:18+00:00",
   "basis": 125,
-  "neuImRadar": 20,
-  "liveBestaetigt": 97,
+  "neuImRadar": 21,
+  "liveBestaetigt": 98,
   "angebote": [
     {
       "id": "aigner-44455",
@@ -4087,6 +4087,29 @@
         "https://images.propstack.de/photos/mWU97PRsMGrMBjjfkW4g3Ux3/photo/i1bSQHKsK3e7vU2sVXfKoWhU/big_2026_07_30_DuW_300dpi-12.jpg"
       ],
       "liveGeprueft": "2026-12-26T20:20:58+00:00"
+    },
+    {
+      "id": "wg-gesucht-14273434",
+      "titel": "Möblierte Zwischenmiete im Glockenbachviertel",
+      "viertel": "Ludwigsvorstadt-Isarvorstadt",
+      "kind": "miete",
+      "zimmer": 4,
+      "qm": 135,
+      "preis": 2750,
+      "balkon": "ja",
+      "balkonText": "Zwei Balkone",
+      "makler": "Privat (WG-Gesucht)",
+      "url": "https://www.wg-gesucht.de/wohnungen-in-Muenchen-Ludwigsvorstadt-Isarvorstadt.14273434.html",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-27T04:20:38+01:00",
+      "erstbestand": false,
+      "hinweis": "Befristete Zwischenmiete vom 01.02. bis 01.07.2027, möbliert. Laut Direktanzeige 2.750 € Grundmiete, 240 € Nebenkosten und 150 € sonstige Kosten, insgesamt 3.140 € monatlich. Wohnungstausch wird nur als Alternative genannt.",
+      "fotos": [
+        "https://img.wg-gesucht.de/media/up/2026/48/3c4bb318900199aff086b90ea77e8589830f7182a35c1c95afe80be2cf2c04f8_IMG_3025.large.jpeg",
+        "https://img.wg-gesucht.de/media/up/2026/47/f8741f445a41f232f3c428ea3ff66a1fd700478172d1b7ddf943f7036df9ca59_IMG_9759.large.jpeg"
+      ],
+      "strasse": "Auenstraße",
+      "liveGeprueft": "2026-12-27T03:20:38+00:00"
     }
   ]
 }
