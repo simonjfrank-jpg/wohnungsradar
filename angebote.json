@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-27T00:21:04+00:00",
-  "vorherigerStand": "2026-12-26T23:22:10+00:00",
+  "stand": "2026-12-27T01:21:18+00:00",
+  "vorherigerStand": "2026-12-27T00:21:04+00:00",
   "basis": 125,
   "neuImRadar": 20,
   "liveBestaetigt": 96,
@@ -1864,7 +1864,7 @@
       "status": "verfuegbar",
       "gefunden": "2026-12-26T19:18:57+01:00",
       "erstbestand": true,
-      "hinweis": "Johannisplatz. Exposé online, Reservierungsstatus nicht angegeben. Bisher im Radar: 4.295.000 €.",
+      "hinweis": "Preisangaben des Anbieters widersprechen sich: Einzel-Exposé 4.495.000 €, Projektübersicht 4.295.000 €. Kein bestätigter Preiswechsel. Reservierungsstatus nicht angegeben.",
       "lat": 48.1344,
       "lng": 11.5997,
       "fotos": [
@@ -1875,7 +1875,7 @@
         "https://www.legat-living.de/assets/images/j/5012961-H3uf8zWFHttnaU4qRqKP5E4j-250311_J16_Fassade_Ost_MorningLight_Wide_V6-ej2cy5a6zkd5k8v.jpg"
       ],
       "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen",
-      "liveGeprueft": "2026-12-26T18:33:39+00:00",
+      "liveGeprueft": "2026-12-27T01:20:59+00:00",
       "strasse": "Johannisplatz",
       "uebernommen": true
     },
