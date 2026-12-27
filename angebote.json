@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-27T01:21:18+00:00",
-  "vorherigerStand": "2026-12-27T00:21:04+00:00",
+  "stand": "2026-12-27T02:21:18+00:00",
+  "vorherigerStand": "2026-12-27T01:21:18+00:00",
   "basis": 125,
   "neuImRadar": 20,
-  "liveBestaetigt": 96,
+  "liveBestaetigt": 97,
   "angebote": [
     {
       "id": "aigner-44455",
@@ -1712,7 +1712,7 @@
       "status": "verfuegbar",
       "gefunden": "2026-12-25T18:55:00+01:00",
       "erstbestand": true,
-      "hinweis": "Neubau im Bau, Türkenstraße 50. Ob noch frei oder reserviert, bitte beim Anbieter prüfen",
+      "hinweis": "Neubau im Bau, Türkenstraße 50. Preisangaben des Anbieters widersprechen sich: Einzel-Exposé 4.145.000 €, Projektübersicht 4.095.000 €. Kein bestätigter Preiswechsel. Reservierungsstatus nicht angegeben.",
       "lat": 48.149,
       "lng": 11.5755,
       "fotos": [
@@ -1725,7 +1725,7 @@
       ],
       "fotoHinweis": "Bilder des Projekts Max Höfe, nicht dieser Einheit",
       "importiert": true,
-      "liveGeprueft": null,
+      "liveGeprueft": "2026-12-27T02:20:48+00:00",
       "pruefstatus": "altbestand",
       "uebernommen": true
     },
@@ -1925,7 +1925,7 @@
       "status": "verfuegbar",
       "gefunden": "2026-12-26T19:18:57+01:00",
       "erstbestand": true,
-      "hinweis": "Johannisplatz. Exposé online, Reservierungsstatus nicht angegeben. Bisher im Radar: 6.195.000 €.",
+      "hinweis": "Johannisplatz. Preisangaben des Anbieters widersprechen sich: Einzel-Exposé 5.995.000 €, Projektübersicht 6.195.000 €. Kein bestätigter Preiswechsel. Reservierungsstatus nicht angegeben.",
       "lat": 48.1344,
       "lng": 11.5997,
       "fotos": [
@@ -1939,7 +1939,7 @@
         "https://www.legat-living.de/assets/images/r/5012970-kPTEjUPVefUDqpAoBtAquwRn-250516_J16_Lobby_V8-se6t9jd4cn48w9n.jpg"
       ],
       "fotoHinweis": "Bilder des Projekts, nicht unbedingt dieser Wohnung. Teils Visualisierungen",
-      "liveGeprueft": "2026-12-26T18:33:39+00:00",
+      "liveGeprueft": "2026-12-27T02:20:19+00:00",
       "strasse": "Johannisplatz",
       "uebernommen": true
     },
@@ -2228,7 +2228,7 @@
       "status": "verfuegbar",
       "gefunden": "2026-12-25T18:45:00+01:00",
       "erstbestand": true,
-      "hinweis": "Möbliert, 6.450 € laut Übersicht inkl. Nebenkosten, Kaltmiete nicht genannt. 6 bis 36 Monate",
+      "hinweis": "Möbliert und laut Anbieter sofort verfügbar, 6 bis 36 Monate. 6.450 € inkl. Nebenkosten, Energie, Internet und Stellplatz; keine separate Kaltmiete angegeben.",
       "lat": 48.1368,
       "lng": 11.556,
       "fotos": [
@@ -2242,8 +2242,7 @@
         "https://www.mrlodge.de/cdn/oig-sm/14956/34/10/Aussicht_10.jpg?t=1786098705"
       ],
       "importiert": true,
-      "liveGeprueft": null,
-      "pruefstatus": "altbestand",
+      "liveGeprueft": "2026-12-27T02:19:59+00:00",
       "uebernommen": true
     },
     {
