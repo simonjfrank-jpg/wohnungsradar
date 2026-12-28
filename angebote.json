@@ -1,9 +1,9 @@
 {
- "stand": "2026-12-27T19:38:22+00:00",
- "vorherigerStand": "2026-12-27T07:36:13+00:00",
+ "stand": "2026-12-28T04:36:30+00:00",
+ "vorherigerStand": "2026-12-27T19:38:22+00:00",
  "basis": 125,
- "neuImRadar": 22,
- "liveBestaetigt": 99,
+ "neuImRadar": 23,
+ "liveBestaetigt": 100,
  "angebote": [
   {
    "id": "aigner-44455",
@@ -4138,6 +4138,30 @@
    ],
    "strasse": "Christophstraße",
    "liveGeprueft": "2026-12-27T19:38:22+00:00"
+  },
+  {
+   "id": "spot-munich-ca32b6b0",
+   "titel": "Loftwohnung mit zwei Terrassen im Glockenbachviertel",
+   "viertel": "Ludwigsvorstadt-Isarvorstadt",
+   "kind": "kauf",
+   "zimmer": 4,
+   "qm": 184,
+   "preis": 3180000,
+   "balkon": "ja",
+   "balkonText": "Zwei Terrassen",
+   "makler": "SPOT Munich",
+   "url": "https://www.spotmunich.de/ff/immobilien/estates/ca32b6b0-6348-4b5f-a783-18709281d8d3/",
+   "status": "verfuegbar",
+   "gefunden": "2026-12-28T05:36:30+01:00",
+   "erstbestand": false,
+   "hinweis": "Kernsanierter Altbau von 1898 im Rückgebäude, 4 Zimmer mit Gästezimmer, zwei Bäder und Gäste-WC, offener Wohn- und Essbereich, Kamin. Zwei Terrassen (Ost und Süd-West).",
+   "fotos": [
+    "https://ik.imagekit.io/spotmunich/tr:w-1200,lo-true,f-webp/https://s3.eu-central-1.amazonaws.com/cloudios.production.image/9a/f73522b9-9a3d-41f3-8a1a-1851ad90309a/d3/ca32b6b0-6348-4b5f-a783-18709281d8d3/3f/c469d4aa-dbbc-4021-b7ba-f8c540b2913f.jpg",
+    "https://ik.imagekit.io/spotmunich/tr:w-1200,lo-true,f-webp/https://s3.eu-central-1.amazonaws.com/cloudios.production.image/9a/f73522b9-9a3d-41f3-8a1a-1851ad90309a/d3/ca32b6b0-6348-4b5f-a783-18709281d8d3/bf/3ac75187-e36f-4d70-9d3c-4533a58bdcbf.jpg",
+    "https://ik.imagekit.io/spotmunich/tr:w-1200,lo-true,f-webp/https://s3.eu-central-1.amazonaws.com/cloudios.production.image/9a/f73522b9-9a3d-41f3-8a1a-1851ad90309a/d3/ca32b6b0-6348-4b5f-a783-18709281d8d3/dc/18b0f0ff-93b7-4b55-b944-a3654884eedc.jpg",
+    "https://ik.imagekit.io/spotmunich/tr:w-1200,lo-true,f-webp/https://s3.eu-central-1.amazonaws.com/cloudios.production.image/9a/f73522b9-9a3d-41f3-8a1a-1851ad90309a/d3/ca32b6b0-6348-4b5f-a783-18709281d8d3/d0/5611aba6-fbc2-4a43-82ea-d539aed3fbd0.jpg"
+   ],
+   "liveGeprueft": "2026-12-28T04:36:30+00:00"
   }
  ]
 }
