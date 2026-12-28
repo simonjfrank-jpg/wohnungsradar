@@ -11,7 +11,7 @@ const state={rows:[],kind:'',fav:false,limit:12,map:null};
 let saved=new Set();try{saved=new Set(JSON.parse(localStorage.getItem('gemerkt')||'[]'));}catch{}
 function persist(){try{localStorage.setItem('gemerkt',JSON.stringify([...saved]));}catch{$('err').textContent='Merkliste konnte auf diesem Gerät nicht gespeichert werden.';}}
 const SYNC='https://wohnungsradar-merkliste.xzpahz.workers.dev/';
-async function loadShared(){try{const r=await fetch(SYNC,{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.ids))return;const remote=new Set(d.ids);if(!remote.size&&saved.size&&localStorage.getItem('gemerktMigriert')!=='1'){localStorage.setItem('gemerktMigriert','1');pushShared([...saved],[]);return;}saved=remote;persist();render();}catch{}}
+async function loadShared(){try{const r=await fetch(SYNC,{cache:'no-store'});if(!r.ok)return;const d=await r.json();if(!Array.isArray(d.ids))return;const remote=new Set(d.ids);if(d.updated===null&&saved.size){pushShared([...saved],[]);return;}saved=remote;persist();render();}catch{}}
 async function pushShared(add,remove){try{await fetch(SYNC,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({add,remove})});}catch{}}
 function live(x){return x.liveGeprueft&&!x.pruefstatus&&x.status!=='weg';}
 const NEW_MS=24*60*60*1000;
