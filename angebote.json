@@ -1,9 +1,9 @@
 {
-  "stand": "2026-12-29T20:37:50+00:00",
-  "vorherigerStand": "2026-12-29T01:20:38+00:00",
+  "stand": "2026-12-30T09:42:05+00:00",
+  "vorherigerStand": "2026-12-29T20:37:50+00:00",
   "basis": 125,
-  "neuImRadar": 25,
-  "liveBestaetigt": 102,
+  "neuImRadar": 33,
+  "liveBestaetigt": 110,
   "angebote": [
     {
       "id": "aigner-44455",
@@ -4208,6 +4208,182 @@
         "https://listingimages.wunderflats.com/72FjMSe59OzevhJJWkNuA-og.jpg"
       ],
       "liveGeprueft": "2026-12-29T20:37:50+00:00"
+    },
+    {
+      "id": "metz28-e14",
+      "titel": "Metz28 E14: 4-Zimmer-Wohnung im Vorderhaus",
+      "viertel": "Haidhausen",
+      "kind": "kauf",
+      "zimmer": 4,
+      "qm": 113.35,
+      "preis": null,
+      "balkon": "offen",
+      "balkonText": "3 Schlafzimmer, 2 Baeder, Panoramafenster",
+      "makler": "Peter Wild Immobilien",
+      "url": "https://metz28.de/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-30T10:42:05+01:00",
+      "erstbestand": false,
+      "hinweis": "Preis auf Anfrage: für keine der 23 Wohnungen ist ein Kaufpreis veröffentlicht. 3 Schlafzimmer, 2 Baeder, Panoramafenster Fertigstellung geplant Sommer 2028, 9 von 23 Wohnungen reserviert. Seit 28.12. bekannt, aufgenommen nach Simons Entscheidung vom 30.12., Angebote ohne Preis nicht zurückzuhalten.",
+      "fotos": [
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-hofhaus.jpg",
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-vorderhaus.jpg"
+      ],
+      "liveGeprueft": "2026-12-30T09:42:05+00:00"
+    },
+    {
+      "id": "metz28-e17",
+      "titel": "Metz28 E17: 4-Zimmer-Wohnung im Hofhaus",
+      "viertel": "Haidhausen",
+      "kind": "kauf",
+      "zimmer": 4,
+      "qm": 130.96,
+      "preis": null,
+      "balkon": "offen",
+      "balkonText": "",
+      "makler": "Peter Wild Immobilien",
+      "url": "https://metz28.de/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-30T10:42:05+01:00",
+      "erstbestand": false,
+      "hinweis": "Preis auf Anfrage: für keine der 23 Wohnungen ist ein Kaufpreis veröffentlicht.  Fertigstellung geplant Sommer 2028, 9 von 23 Wohnungen reserviert. Seit 28.12. bekannt, aufgenommen nach Simons Entscheidung vom 30.12., Angebote ohne Preis nicht zurückzuhalten.",
+      "fotos": [
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-hofhaus.jpg",
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-vorderhaus.jpg"
+      ],
+      "liveGeprueft": "2026-12-30T09:42:05+00:00"
+    },
+    {
+      "id": "metz28-e19",
+      "titel": "Metz28 E19: 4-Zimmer-Wohnung im Hofhaus",
+      "viertel": "Haidhausen",
+      "kind": "kauf",
+      "zimmer": 4,
+      "qm": 130.65,
+      "preis": null,
+      "balkon": "offen",
+      "balkonText": "",
+      "makler": "Peter Wild Immobilien",
+      "url": "https://metz28.de/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-30T10:42:05+01:00",
+      "erstbestand": false,
+      "hinweis": "Preis auf Anfrage: für keine der 23 Wohnungen ist ein Kaufpreis veröffentlicht.  Fertigstellung geplant Sommer 2028, 9 von 23 Wohnungen reserviert. Seit 28.12. bekannt, aufgenommen nach Simons Entscheidung vom 30.12., Angebote ohne Preis nicht zurückzuhalten.",
+      "fotos": [
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-hofhaus.jpg",
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-vorderhaus.jpg"
+      ],
+      "liveGeprueft": "2026-12-30T09:42:05+00:00"
+    },
+    {
+      "id": "metz28-e20",
+      "titel": "Metz28 E20: 4-Zimmer-Wohnung im Hofhaus",
+      "viertel": "Haidhausen",
+      "kind": "kauf",
+      "zimmer": 4,
+      "qm": 116.89,
+      "preis": null,
+      "balkon": "offen",
+      "balkonText": "",
+      "makler": "Peter Wild Immobilien",
+      "url": "https://metz28.de/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-30T10:42:05+01:00",
+      "erstbestand": false,
+      "hinweis": "Preis auf Anfrage: für keine der 23 Wohnungen ist ein Kaufpreis veröffentlicht.  Fertigstellung geplant Sommer 2028, 9 von 23 Wohnungen reserviert. Seit 28.12. bekannt, aufgenommen nach Simons Entscheidung vom 30.12., Angebote ohne Preis nicht zurückzuhalten.",
+      "fotos": [
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-hofhaus.jpg",
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-vorderhaus.jpg"
+      ],
+      "liveGeprueft": "2026-12-30T09:42:05+00:00"
+    },
+    {
+      "id": "metz28-e21",
+      "titel": "Metz28 E21: 4-Zimmer-Wohnung im Hofhaus",
+      "viertel": "Haidhausen",
+      "kind": "kauf",
+      "zimmer": 4,
+      "qm": 129.06,
+      "preis": null,
+      "balkon": "offen",
+      "balkonText": "",
+      "makler": "Peter Wild Immobilien",
+      "url": "https://metz28.de/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-30T10:42:05+01:00",
+      "erstbestand": false,
+      "hinweis": "Preis auf Anfrage: für keine der 23 Wohnungen ist ein Kaufpreis veröffentlicht.  Fertigstellung geplant Sommer 2028, 9 von 23 Wohnungen reserviert. Seit 28.12. bekannt, aufgenommen nach Simons Entscheidung vom 30.12., Angebote ohne Preis nicht zurückzuhalten.",
+      "fotos": [
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-hofhaus.jpg",
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-vorderhaus.jpg"
+      ],
+      "liveGeprueft": "2026-12-30T09:42:05+00:00"
+    },
+    {
+      "id": "metz28-e22",
+      "titel": "Metz28 E22: 5-Zimmer-Wohnung im Hofhaus",
+      "viertel": "Haidhausen",
+      "kind": "kauf",
+      "zimmer": 5,
+      "qm": 195.46,
+      "preis": null,
+      "balkon": "offen",
+      "balkonText": "",
+      "makler": "Peter Wild Immobilien",
+      "url": "https://metz28.de/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-30T10:42:05+01:00",
+      "erstbestand": false,
+      "hinweis": "Preis auf Anfrage: für keine der 23 Wohnungen ist ein Kaufpreis veröffentlicht.  Fertigstellung geplant Sommer 2028, 9 von 23 Wohnungen reserviert. Seit 28.12. bekannt, aufgenommen nach Simons Entscheidung vom 30.12., Angebote ohne Preis nicht zurückzuhalten.",
+      "fotos": [
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-hofhaus.jpg",
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-vorderhaus.jpg"
+      ],
+      "liveGeprueft": "2026-12-30T09:42:05+00:00"
+    },
+    {
+      "id": "metz28-e23",
+      "titel": "Metz28 E23: 4-Zimmer-Wohnung im Hofhaus",
+      "viertel": "Haidhausen",
+      "kind": "kauf",
+      "zimmer": 4,
+      "qm": 119.91,
+      "preis": null,
+      "balkon": "offen",
+      "balkonText": "",
+      "makler": "Peter Wild Immobilien",
+      "url": "https://metz28.de/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-30T10:42:05+01:00",
+      "erstbestand": false,
+      "hinweis": "Preis auf Anfrage: für keine der 23 Wohnungen ist ein Kaufpreis veröffentlicht.  Fertigstellung geplant Sommer 2028, 9 von 23 Wohnungen reserviert. Seit 28.12. bekannt, aufgenommen nach Simons Entscheidung vom 30.12., Angebote ohne Preis nicht zurückzuhalten.",
+      "fotos": [
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-hofhaus.jpg",
+        "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-vorderhaus.jpg"
+      ],
+      "liveGeprueft": "2026-12-30T09:42:05+00:00"
+    },
+    {
+      "id": "prause-tuerkenstrasse-176",
+      "titel": "6-Zimmer-Altbauwohnung an der Türkenstraße",
+      "viertel": "Schwabing",
+      "kind": "miete",
+      "zimmer": 6,
+      "qm": 176,
+      "preis": null,
+      "balkon": "ja",
+      "balkonText": "Balkon zum Innenhof",
+      "makler": "Prause Immobilien",
+      "url": "https://prause-immobilien.de/immobilie/schoene-6-zimmer-altbau-wohnung-in-muenchen-schwabing/",
+      "status": "verfuegbar",
+      "gefunden": "2026-12-30T10:42:05+01:00",
+      "erstbestand": false,
+      "hinweis": "Miete auf Anfrage: das Exposé nennt keine Miete, nur 300 € Betriebskosten. 2. Etage von 4, Zustand gut, zur Miete. Seit 28.12. bekannt, aufgenommen nach Simons Entscheidung vom 30.12., Angebote ohne Preis nicht zurückzuhalten.",
+      "fotos": [
+        "https://prause-immobilien.de/wp-content/uploads/2023/01/IMG_9385-200x300.webp",
+        "https://prause-immobilien.de/wp-content/uploads/2023/01/IMG_9376-200x300.webp"
+      ],
+      "liveGeprueft": "2026-12-30T09:42:05+00:00"
     }
   ]
 }
