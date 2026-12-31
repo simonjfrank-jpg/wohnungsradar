@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-30T21:36:09+00:00",
-  "vorherigerStand": "2026-12-30T09:42:05+00:00",
+  "stand": "2026-12-31T06:36:06+00:00",
+  "vorherigerStand": "2026-12-30T21:36:09+00:00",
   "basis": 125,
   "neuImRadar": 34,
   "liveBestaetigt": 111,
@@ -4121,15 +4121,15 @@
       "kind": "kauf",
       "zimmer": 4,
       "qm": 112,
-      "preis": 1350000,
+      "preis": 1250000,
       "balkon": "offen",
       "balkonText": "",
       "makler": "MB Immobilien",
-      "url": "https://mb-immobilien-gmbh.com/immobilie/muenchner-bestlage-4-zimmer-mit-blick-auf-die-staatskanzlei-licht-grosszuegigkeit-potenzial-2/",
+      "url": "https://mb-immobilien-gmbh.com/immobilie/altstadt-juwel-4-zimmer-mit-blick-auf-die-staatskanzlei-112-m%c2%b2-voller-moeglichkeiten-in-toplage/",
       "status": "verfuegbar",
       "gefunden": "2026-12-27T20:38:22+01:00",
       "erstbestand": false,
-      "hinweis": "Baujahr 1956, 2. Obergeschoss, zwei Bäder, rund 40 m² Wohnbereich. Nach eigenen Vorstellungen zu modernisieren. Balkon, Loggia oder Terrasse im Exposé nicht erwähnt.",
+      "hinweis": "Baujahr 1956, 2. Obergeschoss, zwei Bäder, rund 40 m² Wohnbereich, Zustand laut aktuellem Exposé sanierungsbedürftig. Balkon, Loggia oder Terrasse im Exposé nicht erwähnt. Der Anbieter führt parallel ein zweites Exposé derselben Wohnung, das 1.350.000 € und den Zustand „gepflegt\" nennt; hier ist der neuere Stand verlinkt.",
       "fotos": [
         "https://mb-immobilien-gmbh.com/wp-content/uploads/2026/11/6582840-Sv4ERwPtWrDrNvyYzDevjF6F-59-1024x683.jpg",
         "https://mb-immobilien-gmbh.com/wp-content/uploads/2026/11/6582840-CeX3XyfRETeyT2NAd75acEB3-68-1024x683.jpg",
@@ -4137,7 +4137,7 @@
         "https://mb-immobilien-gmbh.com/wp-content/uploads/2026/11/6582840-XcxpsYENWYAgFu281neSe4ry-35-1024x683.jpg"
       ],
       "strasse": "Christophstraße",
-      "liveGeprueft": "2026-12-27T19:38:22+00:00"
+      "liveGeprueft": "2026-12-31T06:36:06+00:00"
     },
     {
       "id": "spot-munich-ca32b6b0",
