@@ -1,6 +1,6 @@
 {
-  "stand": "2026-12-31T06:36:06+00:00",
-  "vorherigerStand": "2026-12-30T21:36:09+00:00",
+  "stand": "2027-01-01T00:36:35+00:00",
+  "vorherigerStand": "2026-12-31T06:36:06+00:00",
   "basis": 125,
   "neuImRadar": 34,
   "liveBestaetigt": 111,
@@ -4260,20 +4260,20 @@
       "kind": "kauf",
       "zimmer": 4,
       "qm": 130.65,
-      "preis": null,
+      "preis": 2040000,
       "balkon": "ja",
-      "balkonText": "Freibereich (Hofhaus)",
+      "balkonText": "Loggia und Balkon",
       "makler": "Peter Wild Immobilien",
-      "url": "https://metz28.de/",
+      "url": "https://peterwild.de/immobilie/1037-metz28-%c2%b7-4-zimmer-mit/",
       "status": "verfuegbar",
       "gefunden": "2026-12-30T10:42:05+01:00",
       "erstbestand": false,
-      "hinweis": "Preis auf Anfrage: für keine der 23 Wohnungen ist ein Kaufpreis veröffentlicht (Stand 30.12.2026). Fertigstellung geplant Sommer 2028, 9 von 23 Wohnungen reserviert.",
+      "hinweis": "Kaufpreis 2.040.000 € laut Objektexposé (M28V-E19), provisionsfrei, Erstbezug, verfügbar ab Sommer 2028. 130,65 m², 4 Zimmer, 2 Bäder, 1. Obergeschoss, Loggia und Balkon. Die Projektseite nennt noch keine Preise; für die übrigen Wohnungen im Radar bleibt der Preis auf Anfrage.",
       "fotos": [
         "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-hofhaus.jpg",
         "https://metz28.de/wp-content/themes/les-deux-28/assets/images/idee-vorderhaus.jpg"
       ],
-      "liveGeprueft": "2026-12-30T09:42:05+00:00"
+      "liveGeprueft": "2027-01-01T00:36:35+00:00"
     },
     {
       "id": "metz28-e20",
